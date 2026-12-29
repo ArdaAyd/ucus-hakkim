@@ -1,0 +1,20 @@
+[
+ {"id": "m01", "hikaye": "İstanbul'dan Londra'ya 45 dakika geç indik, teknik arıza dediler.", "beklenen_saat": 0.75, "beklenen_tutar": 0},
+ {"id": "m02", "hikaye": "Ankara'dan İzmir'e uçağımız 35 dk rötar yaptı, uçak geç gelmiş.", "beklenen_saat": 0.58, "beklenen_tutar": 0},
+ {"id": "m03", "hikaye": "Antalya'dan Berlin'e 90 dakika geç vardık, uçak bozulmuş.", "beklenen_saat": 1.5, "beklenen_tutar": 0},
+ {"id": "m04", "hikaye": "İzmir'den Münih'e yarım saat geç indik, teknik sebep.", "beklenen_saat": 0.5, "beklenen_tutar": 0},
+ {"id": "m05", "hikaye": "İstanbul'dan Paris'e 200 dakika geç indik, teknik sorun çıkmış.", "beklenen_saat": 3.33, "beklenen_tutar": 400},
+ {"id": "m06", "hikaye": "Adana'dan İstanbul'a 1 saat 15 dakika geç indik, ekip geç kalmış.", "beklenen_saat": 1.25, "beklenen_tutar": 0},
+ {"id": "m07", "hikaye": "İstanbul'dan Roma'ya çeyrek saat geç indik.", "beklenen_saat": 0.25, "beklenen_tutar": 0},
+ {"id": "m08", "hikaye": "Ankara'dan Londra'ya uçağım 240 dakika rötarlı indi, arıza varmış.", "beklenen_saat": 4, "beklenen_tutar": 400},
+ {"id": "m09", "hikaye": "Trabzon'dan İstanbul'a 1 saat 50 dakikalık uçuşumuz 3 buçuk saat geç indi, uçakta arıza varmış.", "beklenen_saat": 3.5, "beklenen_tutar": 100},
+ {"id": "m10", "hikaye": "İstanbul'dan Paris'e normalde 3 saat 40 dakika süren uçuş 3 saat geç indi, teknik sebep dediler.", "beklenen_saat": 3, "beklenen_tutar": 400},
+ {"id": "m11", "hikaye": "İzmir'den Ankara'ya uçuş 20 dakika geç indi, bagajı da 1 saat bekledik.", "beklenen_saat": 0.33, "beklenen_tutar": 0},
+ {"id": "m12", "hikaye": "Samsun'dan İstanbul'a iki saat elli dakika geç indik, teknik arıza.", "beklenen_saat": 2.83, "beklenen_tutar": 0},
+ {"id": "m13", "hikaye": "İstanbul'dan Londra'ya kırk beş dakika geç indik, teknik arıza dediler.", "beklenen_saat": 0.75, "beklenen_tutar": 0},
+ {"id": "m14", "hikaye": "Uçağım 50 dakika gecikti, Ankara'dan Antalya'ya gidiyordum.", "beklenen_saat": 0.83, "beklenen_tutar": 0},
+ {"id": "m15", "hikaye": "İstanbul Berlin uçuşumuz 30 dk rötarlıydı, neden diye sorduk teknik dediler", "beklenen_saat": 0.5, "beklenen_tutar": 0},
+ {"id": "m16", "hikaye": "İzmir'den Roma'ya yirmi dakika geç vardık, uçak arızası.", "beklenen_saat": 0.33, "beklenen_tutar": 0},
+ {"id": "m17", "hikaye": "Ankara'dan Paris'e 1 saat geç indik, teknik sorun.", "beklenen_saat": 1, "beklenen_tutar": 0},
+ {"id": "m18", "hikaye": "İstanbul'dan Amsterdam'a 10 dakika geç indik ama 1 saat bagaj bekledik.", "beklenen_saat": 0.17, "beklenen_tutar": 0}
+]
