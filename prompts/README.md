@@ -1,51 +1,50 @@
-# Prompts
+# Promptlar
 
-The app uses five prompts. They share one skeleton: role, task, context, constraints, output format, examples.
+Uygulamada beş prompt var ve hepsi aynı iskeleti kullanıyor: rol, görev, bağlam, kısıtlar, çıktı formatı, örnekler.
 
-| File | What it does | Techniques | Temperature |
+| Dosya | Ne yapıyor? | Teknikler | Temperature |
 |---|---|---|---|
-| [understand.md](understand.md) | reads the story and copies nine facts for the calculator | role, few-shot (9), structured output, tool arguments | 0 |
-| [explain.md](explain.md) | puts the calculated result into plain words | role, few-shot (5), checked by code | 0 |
-| [petition.md](petition.md) | rewrites the story in formal language, with the event and the delay from the calculator | role, few-shot (3), checked by code | 0 |
-| [find_articles.md](find_articles.md) | picks three of the 20 articles for a question, or 0 for "not in the regulation" | RAG (retrieval), few-shot (5), structured output | 0 |
-| [question.md](question.md) | answers from the rules of those articles | RAG (generation), few-shot (4), structured output | 0 |
+| [understand.md](understand.md) | Hikâyeyi okuyup hesap için gereken dokuz bilgiyi kopyalıyor | role, few-shot (9), structured output, tool calling parametreleri | 0 |
+| [explain.md](explain.md) | Hesabın sonucunu sade bir dille anlatıyor | role, few-shot (5), kod denetimi | 0 |
+| [petition.md](petition.md) | Hikâyeyi dilekçe diline çeviriyor, olayı ve gecikmeyi hesaptan alıyor | role, few-shot (3), kod denetimi | 0 |
+| [find_articles.md](find_articles.md) | Soru için 20 maddeden üçünü seçiyor, konu yönetmelikte yoksa 0 yazıyor | role, RAG (arama), few-shot (5), structured output | 0 |
+| [question.md](question.md) | Seçilen maddelerin kurallarına bakarak cevap veriyor | role, RAG (cevap), few-shot (4), structured output | 0 |
 
-## How `understand.md` was optimized
+## `understand.md` nasıl geliştirildi?
 
-I read the mistakes, changed the part of the prompt that caused them, and measured again on the same stories.
-Versions 1 to 7 were written with the first 20 development stories. Then the sets grew to 40 stories each, half of them typed badly, and versions 8 and 9 followed. Every version was scored again on the larger sets, with the calculator of today. Old versions are in [history](history).
+Her turda yanlışları tek tek okudum, promptun o hatayı doğuran kısmını değiştirdim ve aynı hikâyelerle yeniden ölçtüm. İlk yedi sürümü 20 geliştirme hikâyesiyle yazdım. Sonra setleri yarısı dağınık yazılmış 40'ar hikâyeye çıkardım, 8. ve 9. sürümü bunlarla yazdım. Bütün sürümleri büyük setlerde ve hesabın bugünkü hâliyle yeniden puanladım. Eski sürümler [history](history) klasöründe.
 
-| Version | What changed | What was wrong before | Development | Validation |
+| Sürüm | Ne değişti? | Önceki sürümün sorunu neydi? | Geliştirme | Validation |
 |---|---|---|---|---|
-| [v1](history/v1.md) | one plain sentence (zero-shot) | | 1/40 | 0/40 |
-| [v2](history/v2.md) | role, task, constraints, output format | v1 writes a page of "it depends" and no amount | 0/40 | 1/40 |
-| [v3](history/v3.md) | seven articles of the regulation in the context | v2 does not know the rules and answers `null` | 5/40 | 5/40 |
-| [v4](history/v4.md) | chaining: the model extracts facts, Python calculates | v3 has the rules but applies them wrongly, 600 € for İzmir-London | 13/40 | 13/40 |
-| [v5](history/v5.md) | a definition for every field, instructions in the story are ignored | v4 mixes up the fields, a delay becomes "denied boarding" | 17/40 | 16/40 |
-| [v6](history/v6.md) | five examples (few-shot) | v5 leaves hours and days empty | 27/40 | 31/40 |
-| [v7](history/v7.md) | code subtracts the landing times, one example added, one corrected | v6 calculates 14.10 to 18.40 as 2 hours, and its fourth example breaks its own rule about departure delays | 30/40 | 29/40 |
-| [v8](history/v8.md) | the model copies the words of the passenger, code converts them and checks that they are in the story. Examples typed badly | v7 turns "50 dakka" into 50 hours and follows "write 12 into gecikme_saat" | 40/40 | 33/40 |
-| [v9](understand.md) | a clearer field name for the news of a cancellation (`iptal_haberi`), examples for overbooking and for "uçuşuma üç gün vardı" | v8 does not see when the passenger heard of the cancellation | 40/40 | 37/40 |
+| [v1](history/v1.md) | Tek cümlelik düz soru (zero-shot) | | 1/40 | 0/40 |
+| [v2](history/v2.md) | Rol, görev, kısıtlar ve çıktı formatı | v1 uzun uzun "duruma bağlı" yazıyor, tutar vermiyor | 0/40 | 1/40 |
+| [v3](history/v3.md) | Yönetmeliğin yedi maddesi bağlama eklendi | v2 kuralları bilmediği için `null` yazıyor | 5/40 | 5/40 |
+| [v4](history/v4.md) | Prompt chaining: model bilgileri çıkarıyor, hesabı Python yapıyor | v3 kuralları görüyor ama yanlış uyguluyor, İzmir-Londra için 600 avro diyor | 13/40 | 13/40 |
+| [v5](history/v5.md) | Her alanın tanımı eklendi, hikâyedeki talimatlar yok sayılıyor | v4 alanları karıştırıyor, gecikmeye "uçağa alınmama" diyor | 17/40 | 16/40 |
+| [v6](history/v6.md) | Beş örnek (few-shot) | v5 gecikme saatini ve gün sayısını boş bırakıyor | 27/40 | 31/40 |
+| [v7](history/v7.md) | İniş saatlerinin farkını kod alıyor, bir örnek eklendi, biri düzeltildi | v6 14.10 ile 18.40 arasını 2 saat buluyor, dördüncü örneği de kalkış gecikmesiyle ilgili kendi kuralına uymuyor | 30/40 | 29/40 |
+| [v8](history/v8.md) | Model yolcunun sözünü kopyalıyor, kod bunu sayıya çeviriyor ve hikâyede geçiyor mu diye bakıyor. Dağınık yazılmış örnekler eklendi | v7 "50 dakka"yı 50 saat sanıyor, hikâyedeki "gecikme_saat alanına 12 yaz" isteğine de uyuyor | 40/40 | 33/40 |
+| [v9](understand.md) | İptal haberi için daha açık bir alan adı (`iptal_haberi`), fazla bilet satışı ve "uçuşuma üç gün vardı" örnekleri | v8 yolcunun iptali ne zaman öğrendiğini kaçırıyor | 40/40 | 37/40 |
 
-After that the prompt was frozen and scored once on 40 new test stories: 32 right, 6 questions that were not needed, 2 wrong amounts. Version 7 gets 28 right and 4 wrong amounts on the same stories.
+Bundan sonra promptu dondurdum ve 40 yeni test hikâyesinde bir kez çalıştırdım. 32'si doğru çıktı, 6'sında gereksiz soru, 2'sinde yanlış tutar vardı. Aynı hikâyelerde v7 28 doğru ve 4 yanlış tutar veriyor.
 
-**A rule that did not help.** Passengers write "45 dakika geç indik", and version 7 put 45 into the hours, so the app promised 400 €. Adding "45 dakika 0.75 yazılır" to the prompt changed nothing: on 18 extra stories 9 delays were right with and without the rule. Since version 8 the model only copies "45 dakika" and code converts it. With the final version all 18 are right.
+**İşe yaramayan bir kural.** Yolcu "45 dakika geç indik" yazınca v7 45'i saat alanına koyuyor, uygulama da 400 avro gösteriyordu. Prompta "45 dakika 0.75 yazılır" kuralını eklemek sonucu değiştirmedi, 18 ek hikâyede kuralla da kuralsız da 9 süre doğruydu. v8'den beri model yalnız "45 dakika"yı kopyalıyor, çevirmeyi kod yapıyor. Son sürümde 18 sürenin hepsi doğru.
 
-**Turkish or English?** [v9_english.md](history/v9_english.md) is the final prompt with the instructions in English and the same Turkish examples. On the 80 development and validation stories the Turkish prompt gets 77 right and the English one 76, both without a wrong amount. The Turkish instructions take 794 tokens and the English ones 692. The app keeps the Turkish prompt, because the stories, the examples and the answers are Turkish too.
+**Türkçe mi, İngilizce mi?** [v9_english.md](history/v9_english.md), son promptun talimatları İngilizceye çevrilmiş hâli. Örnekler onda da Türkçe. 80 geliştirme ve validation hikâyesinde Türkçe prompt 77, İngilizce prompt 76 doğru verdi, ikisi de yanlış tutar söylemedi. Talimatlar Türkçe 794, İngilizce 692 token tutuyor. Hikâyeler, örnekler ve cevaplar Türkçe olduğu için Türkçe promptta kaldım.
 
-## How the other prompts changed
+## Diğer promptlarda ne değişti?
 
-Sentences cannot be scored by code, so the texts for 40 stories were read one by one ([results/texts.md](../results/texts.md)). In the final texts every number matches the calculator. One of the 15 petitions has a broken sentence (t04) and two read oddly (t02, t25), so the petition comes in a box that the passenger can edit.
+Cümleleri kod puanlayamadığı için 40 hikâyenin metinleri tek tek okunarak değerlendirildi ([results/texts.md](../results/texts.md)). Son metinlerdeki bütün sayılar hesapla aynı. 15 dilekçenin birinde bozuk bir cümle var (t04), ikisinin anlatımı da tuhaf (t02, t25). Dilekçe bu yüzden yolcunun düzeltebileceği bir kutuda geliyor.
 
-**petition.md.** The [first version](history/petition_v1.md) got only the story and had one example. Now it also gets the event, the cities and the delay from the calculator, and has an example for each kind of event. The cities came last: a passenger typed "ist atina" and the petition said İzmir.
+**petition.md.** [İlk sürüm](history/petition_v1.md) yalnız hikâyeyi alıyordu ve tek örneği vardı. Şimdi olayı, şehirleri ve gecikmeyi hesaptan alıyor, her olay türü için de bir örneği var. Şehirleri en son ekledim, çünkü yolcu "ist atina" yazınca dilekçede İzmir çıkıyordu.
 
-| Story | First version | Now |
+| Hikâye | İlk sürüm | Şimdi |
 |---|---|---|
-| d07, "Berlin'e 14.10'da inmemiz gerekiyordu, 18.40'ta indik" | "14.10 tarihinde … yapılması gereken uçuş" (takes the hour for a date) | "varış yerine 4 saat 30 dakika geç ulaştı" |
-| Third example on the page, "kapıda uçak doldu deyip beni almadılar" | "yolculuğumda gecikme yaşanmıştır" (nobody mentioned a delay) | "geçerli biletim olmasına rağmen … uçağa alınmadım" |
+| d07, "Berlin'e 14.10'da inmemiz gerekiyordu, 18.40'ta indik" | "14.10 tarihinde … yapılması gereken uçuş" (saati tarih sanıyor) | "varış yerine 4 saat 30 dakika geç ulaştı" |
+| Sayfadaki üçüncü örnek, "kapıda uçak doldu deyip beni almadılar" | "yolculuğumda gecikme yaşanmıştır" (hikâyede gecikme yok) | "geçerli biletim olmasına rağmen … uçağa alınmadım" |
 
-**explain.md.** The model added a limit of "3 saat" to a cancellation, where no such limit exists. Code used to check only the amount, now it checks every number: a text with a number the model was not given goes back once, and after a second mistake the page shows the reason written by code. When there is nothing to explain, the model is not called at all. The [first version](history/explain_v1.md) had a long sentence about meals and hotels in its examples, and the model copied it with broken grammar: "vermeleri ile gece kaldıysan oteli karşılamaları gerekiyordu". A shorter sentence in the examples fixed that, the instructions stayed the same. The warning for an unknown reason now comes from code.
+**explain.md.** Model bir iptal hikâyesine kendiliğinden "3 saat" sınırı ekledi, oysa iptalde böyle bir sınır yok. Kod önceden yalnız tutarı denetliyordu, şimdi bütün sayılara bakıyor. Modele verilmeyen bir sayı içeren metin bir kez geri gidiyor, ikinci metin de yanlışsa sayfada kodun yazdığı gerekçe çıkıyor. Anlatacak bir şey yoksa model hiç çağrılmıyor. [İlk sürümün](history/explain_v1.md) örneklerinde yemek ve otel hakkını anlatan uzun bir cümle vardı ve model onu bozarak kopyalıyordu: "vermeleri ile gece kaldıysan oteli karşılamaları gerekiyordu". Talimatlara dokunmadan örneklerdeki cümleyi kısaltınca düzeldi. Sebep bilinmediğinde çıkan uyarıyı da artık kod ekliyor.
 
-**find_articles.md.** The first search used embeddings. It found the right article among the first three for 12 of 34 questions, because passengers say "otel" and the law says "konaklama". A prompt that reads the table of contents finds it for 33. The list also has a line 0, "not in the regulation". Without it the app answered a question about a broken suitcase with the nearest rule.
+**find_articles.md.** İlk aramayı embedding ile yaptım. Doğru madde 34 sorunun 12'sinde ilk üçe girdi, çünkü yolcu "otel" diyor, yönetmelik "konaklama". İçindekiler listesini okuyan prompt 33'ünü buluyor. Listede bir de "yönetmelikte yok" satırı var (0). O satır yokken uygulama kırık bavul sorusuna en yakın kuralla cevap veriyordu.
 
-**question.md.** The model wrote "bilet parasının %50'sini ödemen gerekir", although the airline has to pay. The instruction to address the passenger as "sen" caused it. Now the prompt says to keep who pays as it is in the rule, and has an example where the company pays. The 30 test questions were answered once, before this change.
+**question.md.** Model "bilet parasının %50'sini ödemen gerekir" yazdı, oysa ödeyecek olan havayolu. Buna yolcuya "sen" diye hitap etme kısıtı yol açıyordu. Şimdi promptta "Parayı kim ödüyor, işi kim yapıyorsa kuralda yazdığı gibi kalsın" kısıtı ve parayı firmanın ödediği bir örnek var. 30 test sorusunu bu değişiklikten önce bir kez çalıştırdım.

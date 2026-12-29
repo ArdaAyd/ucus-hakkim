@@ -1,49 +1,55 @@
 # Uçuş Hakkım
 
-Was your flight late, cancelled or overbooked? Tell the app what happened in your own words, in Turkish. It tells you how many euros the airline owes you, why, and writes the petition.
+**Prompt Engineering dersi dönem projesi**<br>
+Arda Aydın, 1306230121<br>
+İstanbul Üniversitesi-Cerrahpaşa, Aralık 2026
 
-<img src="report/figures/app.jpg" width="49%" alt="A passenger's story and the amount the airline owes"> <img src="report/figures/petition.jpg" width="49%" alt="The petition for the same story and the box for questions">
+**Proje raporu:** [report/rapor.pdf](report/rapor.pdf)
 
-Term project for Prompt Engineering. Report in Turkish: [report/rapor.pdf](report/rapor.pdf)
+Uçuşu geciken, iptal edilen ya da uçağa alınmayan yolcu başına geleni kendi cümleleriyle yazıyor. Uygulama havayolunun kaç avro ödemesi gerektiğini ve nedenini söylüyor, istenirse dilekçeyi de yazıyor.
 
-## How it works
+<img src="report/figures/app.jpg" width="49%" alt="Yolcunun hikâyesi ve havayolunun ödemesi gereken tutar"> <img src="report/figures/petition.jpg" width="49%" alt="Aynı hikâyenin dilekçesi ve soru kutusu">
+
+## Nasıl çalışıyor?
 
 ```
-story ──▶ 1 Understand ──▶ 2 Calculate ──▶ 3 Explain ──▶ amount, reason, petition
-          language model    plain Python    language model
+hikâye ──▶ 1 Anla ─────▶ 2 Hesapla ─────▶ 3 Anlat ─────▶ tutar, neden, dilekçe
+           dil modeli    Python kodu      dil modeli
 ```
 
-1. **Understand.** The model fills in nine facts as JSON: what happened, from where to where, how late, why. It does not convert anything, it copies the passenger's own words, such as "3 saat 50dk". [app/reading.py](app/reading.py) turns them into numbers and drops every city and duration that is not in the story. What the passenger did not write stays `null`.
-2. **Calculate.** `hak_hesapla` in [app/rules.py](app/rules.py) applies the Turkish air passenger regulation ([SHY-YOLCU](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15549&MevzuatTur=7&MevzuatTertip=5)). No model here, because a language model cannot be trusted with distances, hours and legal limits. If a fact is missing, the app asks one question instead of guessing.
-3. **Explain.** The model puts the result into plain words and rewrites the story for the petition. Code adds the amount and the articles, and rejects a text with a number that the model was not given.
+1. **Anla.** Model hikâyeyi okuyup dokuz bilgiyi JSON olarak çıkarıyor. Bunların arasında olayın türü, kalkış ve varış şehri, gecikme ve sebep var. Model süreleri sayıya çevirmiyor, yolcunun yazdığını aynen kopyalıyor, örneğin "3 saat 50dk". Kopyaladığı sözü [app/reading.py](app/reading.py) sayıya çeviriyor, hikâyede geçmeyen şehri ve süreyi de siliyor. Yolcunun yazmadığı bilgi `null` kalıyor.
+2. **Hesapla.** [app/rules.py](app/rules.py) dosyasındaki `hak_hesapla` fonksiyonu yolcu hakları yönetmeliğini ([SHY-YOLCU](https://www.mevzuat.gov.tr/mevzuat?MevzuatNo=15549&MevzuatTur=7&MevzuatTertip=5)) uyguluyor. Bu adımda model yok, çünkü dil modeli mesafe, saat farkı ve yasal sınırlarla güvenilir hesap yapamıyor. Gereken bir bilgi eksikse uygulama tahmin yürütmüyor, yolcuya tek bir soru soruyor.
+3. **Anlat.** Model sonucu sade bir dille anlatıyor ve hikâyeyi dilekçe diline çeviriyor. Tutarı ve madde numaralarını kod ekliyor. Modelin metninde ona verilmemiş bir sayı varsa kod metni geri çeviriyor.
 
-A second box answers free questions such as "who pays for the hotel?" with RAG: one prompt picks three of the 20 articles, another answers only from them and names its source. If the regulation says nothing about the topic, the app should say that it found no answer. It did so for 10 of 14 such questions.
+Sayfadaki ikinci kutu "Oteli kim öder?" gibi serbest soruları RAG ile cevaplıyor. İlk prompt 20 maddeden üçünü seçiyor, ikinci prompt yalnız o maddelere bakarak cevap veriyor ve dayandığı maddeyi gösteriyor. Cevap yönetmelikte yoksa uygulamanın bunu söylemesi gerekiyor. Uçuşla ilgisi olmayan 8 sorunun hepsinde, uçuşla ilgili olup yönetmelikte bulunmayan 14 sorunun 10'unda söyledi. Kalan 4 soruda en yakın kuralı anlattı.
 
-## Prompt engineering
+## Kullanılan teknikler
 
-| Technique | Where |
+| Teknik | Nerede? |
 |---|---|
-| Role prompting, few-shot | all five prompts |
-| Structured output | understanding the story, both steps of the question box |
-| Prompt chaining, tool calling | understand → `hak_hesapla` → explain |
-| RAG | the question box |
-| Output checks, prompt injection rule | story, explanation, petition |
+| Role prompting, few-shot | Beş promptun hepsinde |
+| Structured output | Hikâyeyi okurken ve soru kutusunun iki adımında |
+| Prompt chaining, tool calling | Anla → `hak_hesapla` → Anlat |
+| RAG | Soru kutusunda |
+| Çıktı denetimi ve prompt injection önlemi | Hikâyede, açıklamada ve dilekçede |
 
-There are 120 stories: 40 to develop the prompt, 40 to validate it and 40 to test it. Half of them are typed badly, without punctuation or Turkish letters and with typos. The test stories were scored once, after the prompt was frozen.
+## Testler ve sonuçlar
 
-![Prompt versions](report/figures/versions.png)
+Promptu 120 yolcu hikâyesiyle ölçtüm. 40 hikâyeyi promptu geliştirmek, 40'ını validation, son 40'ını da test için ayırdım. Hikâyelerin yarısı telefonda aceleyle yazılmış gibi, noktalaması ve Türkçe harfleri eksik, yazım hataları var. Test hikâyelerini prompt bittikten sonra yalnız bir kez çalıştırdım.
 
-| | Development | Validation | Test |
+![80 geliştirme ve validation hikâyesinde prompt sürümlerinin sonuçları](report/figures/versions.png)
+
+| | Geliştirme | Validation | Test |
 |---|---|---|---|
-| First prompt | 1/40 | 0/40 | |
-| Final prompt | 40/40 | 37/40 | 32/40 |
+| İlk prompt | 1/40 | 0/40 | |
+| Son prompt | 40/40 | 37/40 | 32/40 |
 
-In the test 2 of the 40 answers were a wrong amount, the other 6 misses were a question that was not needed. [prompts/README.md](prompts/README.md) tells what changed in each version. [results/README.md](results/README.md) has all measurements, also for typos, attacks, nine models and an English version of the prompt.
+Testteki 8 yanlışın 2'sinde tutar yanlış, 6'sında ise uygulama gereksiz bir soru soruyor. Her sürümde neyin değiştiği [prompts/README.md](prompts/README.md) sayfasında, bütün ölçümler [results/README.md](results/README.md) sayfasında. Orada yazım hatalarının etkisi, saldırılar, dokuz modelin karşılaştırması ve promptun İngilizce sürümü de var.
 
-## Run it
+## Çalıştırma
 
-1. Install [LM Studio](https://lmstudio.ai), download `gemma-4-e2b-it` and start the server in the Developer tab.
-2. Then:
+1. [LM Studio](https://lmstudio.ai)'yu kurun, `gemma-4-e2b-it` modelini indirin ve Developer sekmesinden sunucuyu başlatın.
+2. Ardından şu komutları çalıştırın:
 
 ```bash
 python -m venv .venv && source .venv/bin/activate
@@ -51,30 +57,29 @@ pip install -r requirements.txt
 python -m app.server
 ```
 
-Open http://localhost:5002. The model runs on your own computer and nothing is sent to the internet.
+Uygulama http://localhost:5002 adresinde açılıyor. Model bilgisayarınızda çalışıyor ve yazdıklarınız internete gönderilmiyor.
 
-Any other server that speaks the OpenAI chat format works too. Set `LLM_URL`, `LLM_MODEL` and, if it needs one, `LLM_KEY`.
+OpenAI sohbet formatını kullanan başka bir sunucu da olur. Bunun için `LLM_URL`, `LLM_MODEL` ve gerekirse `LLM_KEY` ortam değişkenlerini verin.
 
-## Test it
+## Testleri çalıştırma
 
 ```bash
-python -m pytest                                       # the code around the model, no model needed
-python -m tests.evaluate understand --set dogrulama    # the final prompt on the 40 validation stories
-python -m tests.evaluate_rag                           # the question box
-python -m tests.experiments typing                     # typos, attacks and other experiments
+python -m pytest                                       # modelin çevresindeki kod, model gerekmez
+python -m tests.evaluate understand --set dogrulama    # son prompt, 40 validation hikâyesi
+python -m tests.evaluate_rag                           # soru kutusu
+python -m tests.experiments typing                     # yazım hataları
+python -m tests.experiments attacks                    # prompt injection
 ```
 
-## Folders
+## Klasörler
 
 | | |
 |---|---|
-| [app](app) | the prompt chain, the code that checks it, the calculator, the web page |
-| [prompts](prompts) | the five prompts and the earlier versions of the main one |
-| [data](data) | the regulation, its rules in plain words, airport positions |
-| [tests](tests) | 120 stories, 62 questions, 16 attacks, the scripts that score them |
-| [results](results) | every answer and the summary |
-| [report](report) | the project report |
+| [app](app) | Prompt zinciri, modeli denetleyen kod, hesap aracı ve web sayfası |
+| [prompts](prompts) | Beş prompt ve ana promptun eski sürümleri |
+| [data](data) | Yönetmelik, kuralların sade dille yazılmış hâli ve havalimanı konumları |
+| [tests](tests) | 120 hikâye, 62 soru, 16 saldırı ve bunları puanlayan kod |
+| [results](results) | Bütün cevaplar ve ölçümlerin özeti |
+| [report](report) | Proje raporu |
 
-The app is for information, not legal advice. Airport positions come from [OurAirports](https://ourairports.com/data/) (public domain).
-
-Made by Arda Aydın, December 2026.
+Uygulama bilgi amaçlıdır, hukuki danışmanlık yerine geçmez. Havalimanı konumları [OurAirports](https://ourairports.com/data/) verisinden alındı (kamu malı).

@@ -20,15 +20,15 @@ def texts(item):
 
 
 def main():
-    page = ["# Explanations and petitions", "", "What the app writes for each of the 40 test stories. `python -m tests.texts` writes this page."]
+    page = ["# Açıklamalar ve dilekçeler", "", "Uygulamanın 40 test hikâyesi için yazdığı metinler. Bu sayfayı `python -m tests.texts` oluşturuyor."]
     stories = {c["id"]: c["hikaye"] for c in json.loads((ROOT / "tests" / "scenarios.json").read_text("utf-8"))["test"]}
     saved = json.loads((ROOT / "results" / "understand_test.json").read_text("utf-8"))["sonuclar"]
     with ThreadPoolExecutor(4) as pool:
         for r, (result, text, petition) in zip(saved, pool.map(texts, [(stories[r["id"]], r["bilgiler"]) for r in saved])):
             page += ["", f"**{r['id']}** {stories[r['id']]}", ""]
-            page.append(f"- {'Question' if result['durum'] == 'eksik' else 'Explanation'}: {' '.join(text.split())}")
+            page.append(f"- {'Soru' if result['durum'] == 'eksik' else 'Açıklama'}: {' '.join(text.split())}")
             if petition:
-                page.append(f"- Petition: {petition}")
+                page.append(f"- Dilekçe: {petition}")
     (ROOT / "results" / "texts.md").write_text("\n".join(page) + "\n", "utf-8")
 
 

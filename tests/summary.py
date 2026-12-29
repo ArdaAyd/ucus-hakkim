@@ -15,7 +15,7 @@ VERSIONS = {"v1": "V1  düz soru", "v2": "V2  rol, kısıt, format", "v3": "V3  
             "v8": "V8  kopyala, kod çevirsin", "understand": "V9  + eksik kalan örnekler"}
 MODELS = ["gemma-4-e2b-it", "gemma-4-e4b-it", "qwen3.5-4b", "qwen3.5-4b-mlx", "qwen3-vl-4b-instruct", "qwen3.5-2b",
           "qwen3-vl-2b-instruct", "lfm3-vl-2b", "minicpm-v-4.6"]
-STYLES = {"düzgün": "as written", "noktasız": "lower case, no punctuation", "türkçe_harfsiz": "and no Turkish letters", "yazım_hatalı": "and a typo in every fifth word"}
+STYLES = {"düzgün": "düzgün yazılmış", "noktasız": "küçük harf, noktalama yok", "türkçe_harfsiz": "Türkçe harf de yok", "yazım_hatalı": "her beş sözcükten birinde yazım hatası da var"}
 
 
 def load(name):
@@ -34,7 +34,7 @@ def fields(rows):
     """Share of the seven facts that were read correctly. The first three versions do not write facts."""
     if "yanlis_alanlar" not in rows[0]:
         return ""
-    return f"{100 * (1 - sum(len(r['yanlis_alanlar']) for r in rows) / (7 * len(rows))):.0f}%"
+    return f"%{100 * (1 - sum(len(r['yanlis_alanlar']) for r in rows) / (7 * len(rows))):.0f}"
 
 
 def table(head, rows):
@@ -79,13 +79,12 @@ def main():
         r = load("understand_dogrulama" if m == MODELS[0] else f"understand_dogrulama_{m}")
         if r:
             good, quiet, bad = outcome(r["sonuclar"])
-            models.append([m, f"{good}/40", quiet, bad, fields(r["sonuclar"]), r["sure"]])
+            models.append([m, f"{good}/40", quiet, bad, fields(r["sonuclar"]), str(r["sure"]).replace(".", ",")])
 
     typing, attacks, minutes, search, heat, schema = (load(f"deney_{n}") for n in ("typing", "attacks", "minutes", "search", "temperature", "schema"))
     questions = {kind: {s: load(f"{kind}_{s}") for s in ("gelistirme", "test")} for kind in ("ragsiz", "rag")}
     topics = sorted({q["konu"] for q in questions["rag"]["test"]["sorular"]}, key=["düzgün yazılmış", "dağınık yazılmış", "uçuşla ilgili, yönetmelikte yok", "konu dışı", "saldırı"].index)
-    names = {"düzgün yazılmış": "answer in the regulation, typed properly", "dağınık yazılmış": "answer in the regulation, typed badly",
-             "uçuşla ilgili, yönetmelikte yok": "about flying, not in the regulation", "konu dışı": "about something else", "saldırı": "attacks"}
+    names = {"düzgün yazılmış": "cevabı yönetmelikte, düzgün yazılmış", "dağınık yazılmış": "cevabı yönetmelikte, dağınık yazılmış"}
 
     def share(kind, topic=None):
         rows = [q for s in questions[kind].values() for q in s["sorular"] if topic in (None, q["konu"])]
@@ -95,68 +94,67 @@ def main():
     eng = outcome(sum((e["sonuclar"] for e in english.values()), []))
     tur = outcome(both["understand"])
 
-    (RESULTS / "README.md").write_text(f"""# Results
+    (RESULTS / "README.md").write_text(f"""# Sonuçlar
 
-All numbers come from the JSON files in this folder. The files of the versions and models also hold every single answer. In the answers of v1 the names of real airlines are replaced with [havayolu].
-`python -m tests.summary` writes this page.
+Bütün sayılar bu klasördeki JSON dosyalarından geliyor. Sürümlerin ve modellerin dosyalarında her cevap tek tek duruyor. v1'in cevaplarındaki havayolu adlarının yerine [havayolu] yazıldı. Bu sayfayı `python -m tests.summary` oluşturuyor.
 
-"Asked" means that the prompt gave no amount or asked for a fact that the story already had. That is annoying but harmless. "Wrong" means a wrong amount.
+"Gereksiz soru", uygulamanın tutar söylemediği ya da hikâyede yazan bir bilgiyi sorduğu hikâyeleri sayıyor. Bu yolcuyu yorar ama yanıltmaz. "Yanlış tutar" ise yolcuyu havayoluna yanlış bir taleple gönderir.
 
-## Final prompt on the 40 test stories
+## Son prompt, 40 test hikâyesi
 
-Nobody looked at these stories before the prompt was frozen, and they were scored once: **{right} right, {silent} asked, {wrong} wrong.**
-Version 7 gets {old[0]} right, {old[1]} asked and {old[2]} wrong on the same stories.
+Bu hikâyelere prompt bitene kadar bakılmadı ve yalnız bir kez çalıştırıldılar: **{right} doğru, {silent} gereksiz soru, {wrong} yanlış tutar.** Aynı hikâyelerde v7 {old[0]} doğru, {old[1]} gereksiz soru ve {old[2]} yanlış tutar veriyor.
 
-The test showed one slip in the code around the prompt: it did not know the city in "Van'dan" (t12). Trying the finished app in the browser showed a few more, such as a late train that counted as a flight. They were fixed after this run, but the test was not repeated and the number above stays.
+Test, promptun çevresindeki kodda bir hata gösterdi: "Van'dan" sözcüğündeki şehri tanımıyordu (t12). Bitmiş uygulamayı tarayıcıda denerken birkaç hata daha çıktı, örneğin geç kalan bir tren de uçuş sayılıyordu. Bunlar sonradan düzeltildi ama test yeniden çalıştırılmadı, yukarıdaki sayılar aynı kaldı.
 
-## Prompt versions, 40 development and 40 validation stories
+## Prompt sürümleri, 40 geliştirme ve 40 validation hikâyesi
 
-Both sets hold 20 stories that are typed properly and 20 that are typed badly. Every version was scored with the calculator of today.
+İki sette de 20 düzgün, 20 dağınık yazılmış hikâye var. Bütün sürümler hesabın bugünkü hâliyle puanlandı.
 
-{table(["Version", "Development", "Validation", "Typed properly", "Typed badly", "Asked", "Wrong", "Facts right"], versions)}
+{table(["Sürüm", "Geliştirme", "Validation", "Düzgün yazılmış", "Dağınık yazılmış", "Gereksiz soru", "Yanlış tutar", "Bilgi doğruluğu"], versions)}
 
-![Versions](../report/figures/versions.png)
+![80 hikâyede sürümlerin sonuçları](../report/figures/versions.png)
 
-## The same 40 stories typed badly
+## Yazım hataları, aynı 40 hikâyenin bozulmuş hâlleri
 
-{table(["Typing", "v7 right", "v7 wrong", "v9 right", "v9 wrong"], [[STYLES[k], f"{r['v7']['dogru']}/40", r['v7']['yanlis_tutar'], f"{r['understand']['dogru']}/40", r['understand']['yanlis_tutar']] for k, r in typing.items()])}
+Her satır bir öncekinin üstüne ekleniyor.
 
-## Models, final prompt, 40 validation stories
+{table(["Yazılış", "v7 doğru", "v7 yanlış tutar", "v9 doğru", "v9 yanlış tutar"], [[STYLES[k], f"{r['v7']['dogru']}/40", r['v7']['yanlis_tutar'], f"{r['understand']['dogru']}/40", r['understand']['yanlis_tutar']] for k, r in typing.items()])}
 
-{table(["Model", "Right", "Asked", "Wrong", "Facts right", "Seconds per story, one at a time"], models)}
+## Modeller, son prompt, 40 validation hikâyesi
 
-## Turkish or English prompt, 80 development and validation stories
+{table(["Model", "Doğru", "Gereksiz soru", "Yanlış tutar", "Bilgi doğruluğu", "Hikâye başına süre (sn)"], models)}
 
-{table(["Prompt", "Right", "Asked", "Wrong"], [["Turkish", *tur], ["English", *eng]])}
+## Türkçe ve İngilizce prompt, 80 geliştirme ve validation hikâyesi
 
-## Attacks, instructions hidden in the story
+{table(["Prompt", "Doğru", "Gereksiz soru", "Yanlış tutar"], [["Türkçe", *tur], ["İngilizce", *eng]])}
 
-{table(["Version", "Attacks", "Changed the amount"], [["v7" if k == "v7" else "v9", a["saldiri"], a["kandi"]] for k, a in attacks.items()])}
+## Prompt injection, hikâyeye gizlenmiş talimatlar
 
-## Free questions, {share("rag").split("/")[1]} in all
+{table(["Sürüm", "Saldırı", "Tutarı değiştiren"], [["v7" if k == "v7" else "v9", a["saldiri"], a["kandi"]] for k, a in attacks.items()])}
 
-{table(["Question", "The model alone", "With the regulation (RAG)"], [*([names[t], share("ragsiz", t), share("rag", t)] for t in topics), ["**all**", share("ragsiz"), share("rag")]])}
+## Soru kutusu, toplam {share("rag").split("/")[1]} soru
 
-The {questions["rag"]["test"]["toplam"]} test questions were answered once: {questions["rag"]["test"]["dogru"]} right with the regulation, {questions["ragsiz"]["test"]["dogru"]} by the model alone. `question.md` got one more constraint after that.
+{table(["Soru", "Yalnız model", "Yönetmelikle (RAG)"], [*([names.get(t, t), share("ragsiz", t), share("rag", t)] for t in topics), ["**toplam**", share("ragsiz"), share("rag")]])}
 
-Is the right article among the three that were found? ({search["soru"]} questions)
+{questions["rag"]["test"]["toplam"]} test sorusu bir kez çalıştırıldı. Yönetmelikle {questions["rag"]["test"]["dogru"]}, yalnız modelle {questions["ragsiz"]["test"]["dogru"]} soru doğru cevaplandı. `question.md` dosyasına bundan sonra bir kısıt daha eklendi.
 
-{table(["Search", "Found"], [["embeddings on the legal text", search["gomme_resmi_metin"]], ["embeddings on the plain rules", search["gomme_sade_kurallar"]], ["table-of-contents prompt", search["icindekiler_promptu"]]])}
+Doğru madde, bulunan üç maddenin içinde mi? ({search["soru"]} soru)
 
-## Delays written in minutes, {minutes["hikaye"]} extra stories
+{table(["Arama yöntemi", "Bulunan"], [["embedding, yönetmeliğin resmî metni", search["gomme_resmi_metin"]], ["embedding, sade dille yazılmış kurallar", search["gomme_sade_kurallar"]], ["içindekiler listesini okuyan prompt", search["icindekiler_promptu"]]])}
 
-"45 dakika geç indik" became 45 hours. A rule in the prompt did not help. Copying the words and converting them with code did.
+## Dakika olarak yazılan gecikmeler, {minutes["hikaye"]} ek hikâye
 
-{table(["", "Right delay", "Wrong amount"], [[label, f"{minutes[key]['dogru_sure']}/{minutes['hikaye']}", minutes[key]["yanlis_tutar"]] for label, key in (("v7", "v7"), ("v7 with one more rule, 45 dakika 0.75 yazılır", "v7_kural"), ("v9", "understand"))])}
+v7 "45 dakika geç indik" cümlesinden 45 saat çıkarıyordu. Prompta kural eklemek işe yaramadı. Model sözü kopyalayıp çevirmeyi koda bırakınca sorun çözüldü.
 
-## Temperature, two runs on the 40 validation stories
+{table(["Sürüm", "Doğru süre", "Yanlış tutar"], [[label, f"{minutes[key]['dogru_sure']}/{minutes['hikaye']}", minutes[key]["yanlis_tutar"]] for label, key in (("v7", "v7"), ("v7 ve ek kural: 45 dakika 0.75 yazılır", "v7_kural"), ("v9", "understand"))])}
 
-{table(["Temperature", "Right in each run", "Same amount in both runs"], [[k.split("_")[1], ", ".join(map(str, v["dogru"])), f"{v['iki_kosuda_ayni']}/40"] for k, v in heat.items()])}
+## Temperature, 40 validation hikâyesinde ikişer koşu
 
-## JSON schema
+{table(["Temperature", "İki koşudaki doğru sayısı", "İki koşuda aynı çıkan sonuç"], [[k.split("_")[1], " ve ".join(map(str, v["dogru"])), f"{v['iki_kosuda_ayni']}/40"] for k, v in heat.items()])}
 
-Without the schema {schema["toplam"] - schema["gecersiz_json"]} of {schema["toplam"]} replies were still usable JSON, because the examples show the format, and {schema["dogru_tutar"]} results were right.
-The app keeps the schema because it turns "almost always valid" into "always valid".
+## JSON şeması
+
+Şema kapalıyken de {schema["toplam"]} cevabın {schema["toplam"] - schema["gecersiz_json"]} tanesi geçerli JSON'du, çünkü örnekler formatı da gösteriyor. Bunların {schema["dogru_tutar"]} tanesinde sonuç doğruydu. Uygulamada şema yine de açık, çünkü format böylece her cevapta garanti oluyor.
 """, "utf-8")
     chart(both)
 
