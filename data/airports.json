@@ -1,0 +1,1934 @@
+{
+"istanbul": {
+"kod": "IST",
+"ulke": "TR",
+"enlem": 41.2749,
+"boylam": 28.7321
+},
+"sabiha gökçen": {
+"kod": "SAW",
+"ulke": "TR",
+"enlem": 40.8986,
+"boylam": 29.3092
+},
+"istanbul sabiha gökçen": {
+"kod": "SAW",
+"ulke": "TR",
+"enlem": 40.8986,
+"boylam": 29.3092
+},
+"ankara": {
+"kod": "ESB",
+"ulke": "TR",
+"enlem": 40.1281,
+"boylam": 32.9951
+},
+"izmir": {
+"kod": "ADB",
+"ulke": "TR",
+"enlem": 38.2924,
+"boylam": 27.157
+},
+"antalya": {
+"kod": "AYT",
+"ulke": "TR",
+"enlem": 36.8987,
+"boylam": 30.8005
+},
+"adana": {
+"kod": "COV",
+"ulke": "TR",
+"enlem": 36.8915,
+"boylam": 35.0712
+},
+"mersin": {
+"kod": "COV",
+"ulke": "TR",
+"enlem": 36.8915,
+"boylam": 35.0712
+},
+"çukurova": {
+"kod": "COV",
+"ulke": "TR",
+"enlem": 36.8915,
+"boylam": 35.0712
+},
+"trabzon": {
+"kod": "TZX",
+"ulke": "TR",
+"enlem": 40.9951,
+"boylam": 39.7897
+},
+"gaziantep": {
+"kod": "GZT",
+"ulke": "TR",
+"enlem": 36.9472,
+"boylam": 37.4787
+},
+"antep": {
+"kod": "GZT",
+"ulke": "TR",
+"enlem": 36.9472,
+"boylam": 37.4787
+},
+"diyarbakır": {
+"kod": "DIY",
+"ulke": "TR",
+"enlem": 37.8939,
+"boylam": 40.201
+},
+"erzurum": {
+"kod": "ERZ",
+"ulke": "TR",
+"enlem": 39.9565,
+"boylam": 41.1702
+},
+"van": {
+"kod": "VAN",
+"ulke": "TR",
+"enlem": 38.4682,
+"boylam": 43.3323
+},
+"kayseri": {
+"kod": "ASR",
+"ulke": "TR",
+"enlem": 38.7704,
+"boylam": 35.4954
+},
+"konya": {
+"kod": "KYA",
+"ulke": "TR",
+"enlem": 37.979,
+"boylam": 32.5619
+},
+"samsun": {
+"kod": "SZF",
+"ulke": "TR",
+"enlem": 41.254,
+"boylam": 36.5675
+},
+"bodrum": {
+"kod": "BJV",
+"ulke": "TR",
+"enlem": 37.2493,
+"boylam": 27.664
+},
+"milas": {
+"kod": "BJV",
+"ulke": "TR",
+"enlem": 37.2493,
+"boylam": 27.664
+},
+"dalaman": {
+"kod": "DLM",
+"ulke": "TR",
+"enlem": 36.7131,
+"boylam": 28.7925
+},
+"fethiye": {
+"kod": "DLM",
+"ulke": "TR",
+"enlem": 36.7131,
+"boylam": 28.7925
+},
+"marmaris": {
+"kod": "DLM",
+"ulke": "TR",
+"enlem": 36.7131,
+"boylam": 28.7925
+},
+"malatya": {
+"kod": "MLX",
+"ulke": "TR",
+"enlem": 38.4353,
+"boylam": 38.091
+},
+"elazığ": {
+"kod": "EZS",
+"ulke": "TR",
+"enlem": 38.598,
+"boylam": 39.2835
+},
+"hatay": {
+"kod": "HTY",
+"ulke": "TR",
+"enlem": 36.3608,
+"boylam": 36.2856
+},
+"antakya": {
+"kod": "HTY",
+"ulke": "TR",
+"enlem": 36.3608,
+"boylam": 36.2856
+},
+"şanlıurfa": {
+"kod": "GNY",
+"ulke": "TR",
+"enlem": 37.4457,
+"boylam": 38.8956
+},
+"urfa": {
+"kod": "GNY",
+"ulke": "TR",
+"enlem": 37.4457,
+"boylam": 38.8956
+},
+"mardin": {
+"kod": "MQM",
+"ulke": "TR",
+"enlem": 37.2233,
+"boylam": 40.6317
+},
+"batman": {
+"kod": "BAL",
+"ulke": "TR",
+"enlem": 37.929,
+"boylam": 41.1166
+},
+"ağrı": {
+"kod": "AJI",
+"ulke": "TR",
+"enlem": 39.6556,
+"boylam": 43.0257
+},
+"kars": {
+"kod": "KSY",
+"ulke": "TR",
+"enlem": 40.5622,
+"boylam": 43.115
+},
+"erzincan": {
+"kod": "ERC",
+"ulke": "TR",
+"enlem": 39.7102,
+"boylam": 39.527
+},
+"sivas": {
+"kod": "VAS",
+"ulke": "TR",
+"enlem": 39.8138,
+"boylam": 36.9035
+},
+"tokat": {
+"kod": "TJK",
+"ulke": "TR",
+"enlem": 40.3247,
+"boylam": 36.3906
+},
+"amasya": {
+"kod": "MZH",
+"ulke": "TR",
+"enlem": 40.8294,
+"boylam": 35.522
+},
+"merzifon": {
+"kod": "MZH",
+"ulke": "TR",
+"enlem": 40.8294,
+"boylam": 35.522
+},
+"çanakkale": {
+"kod": "CKZ",
+"ulke": "TR",
+"enlem": 40.1377,
+"boylam": 26.4268
+},
+"denizli": {
+"kod": "DNZ",
+"ulke": "TR",
+"enlem": 37.7856,
+"boylam": 29.7013
+},
+"ısparta": {
+"kod": "ISE",
+"ulke": "TR",
+"enlem": 37.8554,
+"boylam": 30.3684
+},
+"eskişehir": {
+"kod": "AOE",
+"ulke": "TR",
+"enlem": 39.8116,
+"boylam": 30.5193
+},
+"bursa": {
+"kod": "YEI",
+"ulke": "TR",
+"enlem": 40.2552,
+"boylam": 29.5626
+},
+"balıkesir": {
+"kod": "EDO",
+"ulke": "TR",
+"enlem": 39.5525,
+"boylam": 27.0102
+},
+"edremit": {
+"kod": "EDO",
+"ulke": "TR",
+"enlem": 39.5525,
+"boylam": 27.0102
+},
+"tekirdağ": {
+"kod": "TEQ",
+"ulke": "TR",
+"enlem": 41.1382,
+"boylam": 27.9191
+},
+"kocaeli": {
+"kod": "KCO",
+"ulke": "TR",
+"enlem": 40.735,
+"boylam": 30.0833
+},
+"izmit": {
+"kod": "KCO",
+"ulke": "TR",
+"enlem": 40.735,
+"boylam": 30.0833
+},
+"zonguldak": {
+"kod": "ONQ",
+"ulke": "TR",
+"enlem": 41.5064,
+"boylam": 32.0886
+},
+"kastamonu": {
+"kod": "KFS",
+"ulke": "TR",
+"enlem": 41.3142,
+"boylam": 33.7958
+},
+"sinop": {
+"kod": "NOP",
+"ulke": "TR",
+"enlem": 42.0183,
+"boylam": 35.0718
+},
+"ordu": {
+"kod": "OGU",
+"ulke": "TR",
+"enlem": 40.9669,
+"boylam": 38.086
+},
+"giresun": {
+"kod": "OGU",
+"ulke": "TR",
+"enlem": 40.9669,
+"boylam": 38.086
+},
+"rize": {
+"kod": "RZV",
+"ulke": "TR",
+"enlem": 41.1798,
+"boylam": 40.8488
+},
+"artvin": {
+"kod": "RZV",
+"ulke": "TR",
+"enlem": 41.1798,
+"boylam": 40.8488
+},
+"adıyaman": {
+"kod": "ADF",
+"ulke": "TR",
+"enlem": 37.7314,
+"boylam": 38.4689
+},
+"kahramanmaraş": {
+"kod": "KCM",
+"ulke": "TR",
+"enlem": 37.5388,
+"boylam": 36.9535
+},
+"maraş": {
+"kod": "KCM",
+"ulke": "TR",
+"enlem": 37.5388,
+"boylam": 36.9535
+},
+"muş": {
+"kod": "MSR",
+"ulke": "TR",
+"enlem": 38.7478,
+"boylam": 41.6612
+},
+"bingöl": {
+"kod": "BGG",
+"ulke": "TR",
+"enlem": 38.8601,
+"boylam": 40.5945
+},
+"ığdır": {
+"kod": "IGD",
+"ulke": "TR",
+"enlem": 39.9766,
+"boylam": 43.8766
+},
+"hakkari": {
+"kod": "YKO",
+"ulke": "TR",
+"enlem": 37.5497,
+"boylam": 44.2381
+},
+"yüksekova": {
+"kod": "YKO",
+"ulke": "TR",
+"enlem": 37.5497,
+"boylam": 44.2381
+},
+"siirt": {
+"kod": "SXZ",
+"ulke": "TR",
+"enlem": 37.9789,
+"boylam": 41.8404
+},
+"şırnak": {
+"kod": "NKT",
+"ulke": "TR",
+"enlem": 37.3647,
+"boylam": 42.0582
+},
+"nevşehir": {
+"kod": "NAV",
+"ulke": "TR",
+"enlem": 38.7719,
+"boylam": 34.5345
+},
+"kapadokya": {
+"kod": "NAV",
+"ulke": "TR",
+"enlem": 38.7719,
+"boylam": 34.5345
+},
+"kütahya": {
+"kod": "KZR",
+"ulke": "TR",
+"enlem": 39.1111,
+"boylam": 30.1304
+},
+"afyon": {
+"kod": "KZR",
+"ulke": "TR",
+"enlem": 39.1111,
+"boylam": 30.1304
+},
+"uşak": {
+"kod": "KZR",
+"ulke": "TR",
+"enlem": 39.1111,
+"boylam": 30.1304
+},
+"alanya": {
+"kod": "GZP",
+"ulke": "TR",
+"enlem": 36.2988,
+"boylam": 32.297
+},
+"gazipaşa": {
+"kod": "GZP",
+"ulke": "TR",
+"enlem": 36.2988,
+"boylam": 32.297
+},
+"londra": {
+"kod": "LHR",
+"ulke": "GB",
+"enlem": 51.4707,
+"boylam": -0.4599
+},
+"paris": {
+"kod": "CDG",
+"ulke": "FR",
+"enlem": 49.009,
+"boylam": 2.5541
+},
+"berlin": {
+"kod": "BER",
+"ulke": "DE",
+"enlem": 52.3617,
+"boylam": 13.5023
+},
+"münih": {
+"kod": "MUC",
+"ulke": "DE",
+"enlem": 48.3538,
+"boylam": 11.7861
+},
+"frankfurt": {
+"kod": "FRA",
+"ulke": "DE",
+"enlem": 50.0267,
+"boylam": 8.5584
+},
+"köln": {
+"kod": "CGN",
+"ulke": "DE",
+"enlem": 50.8659,
+"boylam": 7.1427
+},
+"düsseldorf": {
+"kod": "DUS",
+"ulke": "DE",
+"enlem": 51.2895,
+"boylam": 6.7668
+},
+"hamburg": {
+"kod": "HAM",
+"ulke": "DE",
+"enlem": 53.6304,
+"boylam": 9.9882
+},
+"stuttgart": {
+"kod": "STR",
+"ulke": "DE",
+"enlem": 48.6899,
+"boylam": 9.222
+},
+"hannover": {
+"kod": "HAJ",
+"ulke": "DE",
+"enlem": 52.4611,
+"boylam": 9.6851
+},
+"nürnberg": {
+"kod": "NUE",
+"ulke": "DE",
+"enlem": 49.4987,
+"boylam": 11.0781
+},
+"amsterdam": {
+"kod": "AMS",
+"ulke": "NL",
+"enlem": 52.3086,
+"boylam": 4.7639
+},
+"brüksel": {
+"kod": "BRU",
+"ulke": "BE",
+"enlem": 50.9014,
+"boylam": 4.4844
+},
+"viyana": {
+"kod": "VIE",
+"ulke": "AT",
+"enlem": 48.1103,
+"boylam": 16.5697
+},
+"zürih": {
+"kod": "ZRH",
+"ulke": "CH",
+"enlem": 47.4581,
+"boylam": 8.5481
+},
+"cenevre": {
+"kod": "GVA",
+"ulke": "CH",
+"enlem": 46.2381,
+"boylam": 6.109
+},
+"basel": {
+"kod": "BSL",
+"ulke": "FR",
+"enlem": 47.6007,
+"boylam": 7.5211
+},
+"roma": {
+"kod": "FCO",
+"ulke": "IT",
+"enlem": 41.8045,
+"boylam": 12.252
+},
+"milano": {
+"kod": "MXP",
+"ulke": "IT",
+"enlem": 45.6306,
+"boylam": 8.7281
+},
+"venedik": {
+"kod": "VCE",
+"ulke": "IT",
+"enlem": 45.5053,
+"boylam": 12.3519
+},
+"bologna": {
+"kod": "BLQ",
+"ulke": "IT",
+"enlem": 44.5354,
+"boylam": 11.2887
+},
+"napoli": {
+"kod": "NAP",
+"ulke": "IT",
+"enlem": 40.886,
+"boylam": 14.2908
+},
+"madrid": {
+"kod": "MAD",
+"ulke": "ES",
+"enlem": 40.4934,
+"boylam": -3.5722
+},
+"barselona": {
+"kod": "BCN",
+"ulke": "ES",
+"enlem": 41.2971,
+"boylam": 2.0785
+},
+"malaga": {
+"kod": "AGP",
+"ulke": "ES",
+"enlem": 36.6782,
+"boylam": -4.5002
+},
+"lizbon": {
+"kod": "LIS",
+"ulke": "PT",
+"enlem": 38.7813,
+"boylam": -9.1359
+},
+"porto": {
+"kod": "OPO",
+"ulke": "PT",
+"enlem": 41.2481,
+"boylam": -8.6814
+},
+"atina": {
+"kod": "ATH",
+"ulke": "GR",
+"enlem": 37.9364,
+"boylam": 23.9445
+},
+"selanik": {
+"kod": "SKG",
+"ulke": "GR",
+"enlem": 40.5193,
+"boylam": 22.97
+},
+"sofya": {
+"kod": "SOF",
+"ulke": "BG",
+"enlem": 42.6964,
+"boylam": 23.4177
+},
+"bükreş": {
+"kod": "OTP",
+"ulke": "RO",
+"enlem": 44.5718,
+"boylam": 26.1033
+},
+"budapeşte": {
+"kod": "BUD",
+"ulke": "HU",
+"enlem": 47.4302,
+"boylam": 19.2624
+},
+"prag": {
+"kod": "PRG",
+"ulke": "CZ",
+"enlem": 50.1009,
+"boylam": 14.2599
+},
+"varşova": {
+"kod": "WAW",
+"ulke": "PL",
+"enlem": 52.1657,
+"boylam": 20.9671
+},
+"krakow": {
+"kod": "KRK",
+"ulke": "PL",
+"enlem": 50.0777,
+"boylam": 19.7848
+},
+"kopenhag": {
+"kod": "CPH",
+"ulke": "DK",
+"enlem": 55.6179,
+"boylam": 12.656
+},
+"stokholm": {
+"kod": "ARN",
+"ulke": "SE",
+"enlem": 59.6485,
+"boylam": 17.9288
+},
+"oslo": {
+"kod": "OSL",
+"ulke": "NO",
+"enlem": 60.1939,
+"boylam": 11.1004
+},
+"helsinki": {
+"kod": "HEL",
+"ulke": "FI",
+"enlem": 60.3184,
+"boylam": 24.9633
+},
+"dublin": {
+"kod": "DUB",
+"ulke": "IE",
+"enlem": 53.4287,
+"boylam": -6.2621
+},
+"manchester": {
+"kod": "MAN",
+"ulke": "GB",
+"enlem": 53.3494,
+"boylam": -2.2795
+},
+"edinburgh": {
+"kod": "EDI",
+"ulke": "GB",
+"enlem": 55.9501,
+"boylam": -3.3723
+},
+"belgrad": {
+"kod": "BEG",
+"ulke": "RS",
+"enlem": 44.8184,
+"boylam": 20.3091
+},
+"üsküp": {
+"kod": "SKP",
+"ulke": "MK",
+"enlem": 41.9581,
+"boylam": 21.6226
+},
+"saraybosna": {
+"kod": "SJJ",
+"ulke": "BA",
+"enlem": 43.8246,
+"boylam": 18.3315
+},
+"priştine": {
+"kod": "PRN",
+"ulke": "XK",
+"enlem": 42.5728,
+"boylam": 21.0358
+},
+"tiran": {
+"kod": "TIA",
+"ulke": "AL",
+"enlem": 41.4147,
+"boylam": 19.7206
+},
+"podgorica": {
+"kod": "TGD",
+"ulke": "ME",
+"enlem": 42.3594,
+"boylam": 19.2519
+},
+"zagreb": {
+"kod": "ZAG",
+"ulke": "HR",
+"enlem": 45.7429,
+"boylam": 16.0688
+},
+"ljubljana": {
+"kod": "LJU",
+"ulke": "SI",
+"enlem": 46.2237,
+"boylam": 14.4576
+},
+"kişinev": {
+"kod": "RMO",
+"ulke": "MD",
+"enlem": 46.9277,
+"boylam": 28.9317
+},
+"kiev": {
+"kod": "KBP",
+"ulke": "UA",
+"enlem": 50.345,
+"boylam": 30.8947
+},
+"moskova": {
+"kod": "VKO",
+"ulke": "RU",
+"enlem": 55.5915,
+"boylam": 37.2615
+},
+"st petersburg": {
+"kod": "LED",
+"ulke": "RU",
+"enlem": 59.8003,
+"boylam": 30.2625
+},
+"minsk": {
+"kod": "MSQ",
+"ulke": "BY",
+"enlem": 53.8881,
+"boylam": 28.04
+},
+"riga": {
+"kod": "RIX",
+"ulke": "LV",
+"enlem": 56.9208,
+"boylam": 23.9707
+},
+"vilnius": {
+"kod": "VNO",
+"ulke": "LT",
+"enlem": 54.6341,
+"boylam": 25.2858
+},
+"tallinn": {
+"kod": "TLL",
+"ulke": "EE",
+"enlem": 59.4132,
+"boylam": 24.8326
+},
+"tiflis": {
+"kod": "TBS",
+"ulke": "GE",
+"enlem": 41.6692,
+"boylam": 44.9547
+},
+"batum": {
+"kod": "BUS",
+"ulke": "GE",
+"enlem": 41.6094,
+"boylam": 41.6003
+},
+"bakü": {
+"kod": "GYD",
+"ulke": "AZ",
+"enlem": 40.4728,
+"boylam": 50.0509
+},
+"erivan": {
+"kod": "EVN",
+"ulke": "AM",
+"enlem": 40.1489,
+"boylam": 44.3979
+},
+"aşkabat": {
+"kod": "ASB",
+"ulke": "TM",
+"enlem": 37.9868,
+"boylam": 58.361
+},
+"taşkent": {
+"kod": "TAS",
+"ulke": "UZ",
+"enlem": 41.2579,
+"boylam": 69.2812
+},
+"semerkant": {
+"kod": "SKD",
+"ulke": "UZ",
+"enlem": 39.7018,
+"boylam": 66.9815
+},
+"almatı": {
+"kod": "ALA",
+"ulke": "KZ",
+"enlem": 43.3543,
+"boylam": 77.0428
+},
+"astana": {
+"kod": "NQZ",
+"ulke": "KZ",
+"enlem": 51.027,
+"boylam": 71.4671
+},
+"bişkek": {
+"kod": "BSZ",
+"ulke": "KG",
+"enlem": 43.0613,
+"boylam": 74.4776
+},
+"duşanbe": {
+"kod": "DYU",
+"ulke": "TJ",
+"enlem": 38.5437,
+"boylam": 68.823
+},
+"tahran": {
+"kod": "IKA",
+"ulke": "IR",
+"enlem": 35.4161,
+"boylam": 51.1522
+},
+"tebriz": {
+"kod": "TBZ",
+"ulke": "IR",
+"enlem": 38.1339,
+"boylam": 46.235
+},
+"bağdat": {
+"kod": "BGW",
+"ulke": "IQ",
+"enlem": 33.2625,
+"boylam": 44.2346
+},
+"erbil": {
+"kod": "EBL",
+"ulke": "IQ",
+"enlem": 36.236,
+"boylam": 43.9466
+},
+"beyrut": {
+"kod": "BEY",
+"ulke": "LB",
+"enlem": 33.8198,
+"boylam": 35.4874
+},
+"amman": {
+"kod": "AMM",
+"ulke": "JO",
+"enlem": 31.7226,
+"boylam": 35.9932
+},
+"şam": {
+"kod": "DAM",
+"ulke": "SY",
+"enlem": 33.4115,
+"boylam": 36.5156
+},
+"tel aviv": {
+"kod": "TLV",
+"ulke": "IL",
+"enlem": 32.0114,
+"boylam": 34.8867
+},
+"kahire": {
+"kod": "CAI",
+"ulke": "EG",
+"enlem": 30.1115,
+"boylam": 31.3967
+},
+"hurgada": {
+"kod": "HRG",
+"ulke": "EG",
+"enlem": 27.1768,
+"boylam": 33.7967
+},
+"şarm el şeyh": {
+"kod": "SSH",
+"ulke": "EG",
+"enlem": 27.9773,
+"boylam": 34.3947
+},
+"tunus": {
+"kod": "TUN",
+"ulke": "TN",
+"enlem": 36.851,
+"boylam": 10.2272
+},
+"cezayir": {
+"kod": "ALG",
+"ulke": "DZ",
+"enlem": 36.6939,
+"boylam": 3.2145
+},
+"kazablanka": {
+"kod": "CMN",
+"ulke": "MA",
+"enlem": 33.3675,
+"boylam": -7.59
+},
+"marakeş": {
+"kod": "RAK",
+"ulke": "MA",
+"enlem": 31.6048,
+"boylam": -8.0358
+},
+"dubai": {
+"kod": "DXB",
+"ulke": "AE",
+"enlem": 25.2498,
+"boylam": 55.371
+},
+"abu dabi": {
+"kod": "AUH",
+"ulke": "AE",
+"enlem": 24.441,
+"boylam": 54.6492
+},
+"doha": {
+"kod": "DOH",
+"ulke": "QA",
+"enlem": 25.2731,
+"boylam": 51.6081
+},
+"kuveyt": {
+"kod": "KWI",
+"ulke": "KW",
+"enlem": 29.2245,
+"boylam": 47.9698
+},
+"bahreyn": {
+"kod": "BAH",
+"ulke": "BH",
+"enlem": 26.2673,
+"boylam": 50.6376
+},
+"maskat": {
+"kod": "MCT",
+"ulke": "OM",
+"enlem": 23.6002,
+"boylam": 58.2853
+},
+"riyad": {
+"kod": "RUH",
+"ulke": "SA",
+"enlem": 24.9576,
+"boylam": 46.6988
+},
+"cidde": {
+"kod": "JED",
+"ulke": "SA",
+"enlem": 21.6802,
+"boylam": 39.1574
+},
+"medine": {
+"kod": "MED",
+"ulke": "SA",
+"enlem": 24.5534,
+"boylam": 39.7051
+},
+"islamabad": {
+"kod": "ISB",
+"ulke": "PK",
+"enlem": 33.549,
+"boylam": 72.8257
+},
+"karaçi": {
+"kod": "KHI",
+"ulke": "PK",
+"enlem": 24.9065,
+"boylam": 67.1608
+},
+"lahor": {
+"kod": "LHE",
+"ulke": "PK",
+"enlem": 31.5216,
+"boylam": 74.4036
+},
+"delhi": {
+"kod": "DEL",
+"ulke": "IN",
+"enlem": 28.5556,
+"boylam": 77.0952
+},
+"yeni delhi": {
+"kod": "DEL",
+"ulke": "IN",
+"enlem": 28.5556,
+"boylam": 77.0952
+},
+"mumbai": {
+"kod": "BOM",
+"ulke": "IN",
+"enlem": 19.0887,
+"boylam": 72.8679
+},
+"dakka": {
+"kod": "DAC",
+"ulke": "BD",
+"enlem": 23.8433,
+"boylam": 90.3978
+},
+"kolombo": {
+"kod": "CMB",
+"ulke": "LK",
+"enlem": 7.1808,
+"boylam": 79.8841
+},
+"male": {
+"kod": "MLE",
+"ulke": "MV",
+"enlem": 4.1918,
+"boylam": 73.5291
+},
+"maldivler": {
+"kod": "MLE",
+"ulke": "MV",
+"enlem": 4.1918,
+"boylam": 73.5291
+},
+"bangkok": {
+"kod": "BKK",
+"ulke": "TH",
+"enlem": 13.6811,
+"boylam": 100.747
+},
+"phuket": {
+"kod": "HKT",
+"ulke": "TH",
+"enlem": 8.1133,
+"boylam": 98.3174
+},
+"singapur": {
+"kod": "SIN",
+"ulke": "SG",
+"enlem": 1.3502,
+"boylam": 103.994
+},
+"kuala lumpur": {
+"kod": "KUL",
+"ulke": "MY",
+"enlem": 2.7456,
+"boylam": 101.71
+},
+"cakarta": {
+"kod": "CGK",
+"ulke": "ID",
+"enlem": -6.1256,
+"boylam": 106.656
+},
+"bali": {
+"kod": "DPS",
+"ulke": "ID",
+"enlem": -8.7484,
+"boylam": 115.1671
+},
+"ho chi minh": {
+"kod": "SGN",
+"ulke": "VN",
+"enlem": 10.8188,
+"boylam": 106.652
+},
+"hanoi": {
+"kod": "HAN",
+"ulke": "VN",
+"enlem": 21.2212,
+"boylam": 105.807
+},
+"manila": {
+"kod": "MNL",
+"ulke": "PH",
+"enlem": 14.5086,
+"boylam": 121.02
+},
+"hong kong": {
+"kod": "HKG",
+"ulke": "HK",
+"enlem": 22.3118,
+"boylam": 113.9149
+},
+"pekin": {
+"kod": "PEK",
+"ulke": "CN",
+"enlem": 40.0773,
+"boylam": 116.5967
+},
+"şanghay": {
+"kod": "PVG",
+"ulke": "CN",
+"enlem": 31.1434,
+"boylam": 121.805
+},
+"guangzhou": {
+"kod": "CAN",
+"ulke": "CN",
+"enlem": 23.3924,
+"boylam": 113.299
+},
+"tokyo": {
+"kod": "HND",
+"ulke": "JP",
+"enlem": 35.5497,
+"boylam": 139.787
+},
+"osaka": {
+"kod": "KIX",
+"ulke": "JP",
+"enlem": 34.4273,
+"boylam": 135.244
+},
+"seul": {
+"kod": "ICN",
+"ulke": "KR",
+"enlem": 37.4691,
+"boylam": 126.451
+},
+"taipei": {
+"kod": "TPE",
+"ulke": "TW",
+"enlem": 25.0777,
+"boylam": 121.233
+},
+"new york": {
+"kod": "JFK",
+"ulke": "US",
+"enlem": 40.6394,
+"boylam": -73.7793
+},
+"boston": {
+"kod": "BOS",
+"ulke": "US",
+"enlem": 42.362,
+"boylam": -71.0079
+},
+"washington": {
+"kod": "IAD",
+"ulke": "US",
+"enlem": 38.9445,
+"boylam": -77.4558
+},
+"chicago": {
+"kod": "ORD",
+"ulke": "US",
+"enlem": 41.9786,
+"boylam": -87.9048
+},
+"şikago": {
+"kod": "ORD",
+"ulke": "US",
+"enlem": 41.9786,
+"boylam": -87.9048
+},
+"miami": {
+"kod": "MIA",
+"ulke": "US",
+"enlem": 25.796,
+"boylam": -80.2898
+},
+"atlanta": {
+"kod": "ATL",
+"ulke": "US",
+"enlem": 33.6367,
+"boylam": -84.4281
+},
+"los angeles": {
+"kod": "LAX",
+"ulke": "US",
+"enlem": 33.9425,
+"boylam": -118.408
+},
+"san francisco": {
+"kod": "SFO",
+"ulke": "US",
+"enlem": 37.6198,
+"boylam": -122.3748
+},
+"seattle": {
+"kod": "SEA",
+"ulke": "US",
+"enlem": 47.4479,
+"boylam": -122.3103
+},
+"houston": {
+"kod": "IAH",
+"ulke": "US",
+"enlem": 29.9844,
+"boylam": -95.3414
+},
+"dallas": {
+"kod": "DFW",
+"ulke": "US",
+"enlem": 32.8968,
+"boylam": -97.038
+},
+"detroit": {
+"kod": "DTW",
+"ulke": "US",
+"enlem": 42.2138,
+"boylam": -83.3538
+},
+"denver": {
+"kod": "DEN",
+"ulke": "US",
+"enlem": 39.86,
+"boylam": -104.6738
+},
+"toronto": {
+"kod": "YYZ",
+"ulke": "CA",
+"enlem": 43.6759,
+"boylam": -79.6294
+},
+"montreal": {
+"kod": "YUL",
+"ulke": "CA",
+"enlem": 45.4678,
+"boylam": -73.7423
+},
+"vancouver": {
+"kod": "YVR",
+"ulke": "CA",
+"enlem": 49.1939,
+"boylam": -123.184
+},
+"meksiko": {
+"kod": "MEX",
+"ulke": "MX",
+"enlem": 19.4358,
+"boylam": -99.0703
+},
+"cancun": {
+"kod": "CUN",
+"ulke": "MX",
+"enlem": 21.0408,
+"boylam": -86.8735
+},
+"havana": {
+"kod": "HAV",
+"ulke": "CU",
+"enlem": 22.9892,
+"boylam": -82.4091
+},
+"bogota": {
+"kod": "BOG",
+"ulke": "CO",
+"enlem": 4.7016,
+"boylam": -74.1469
+},
+"sao paulo": {
+"kod": "GRU",
+"ulke": "BR",
+"enlem": -23.4313,
+"boylam": -46.47
+},
+"buenos aires": {
+"kod": "EZE",
+"ulke": "AR",
+"enlem": -34.8222,
+"boylam": -58.5358
+},
+"johannesburg": {
+"kod": "JNB",
+"ulke": "ZA",
+"enlem": -26.1401,
+"boylam": 28.2468
+},
+"cape town": {
+"kod": "CPT",
+"ulke": "ZA",
+"enlem": -33.974,
+"boylam": 18.6043
+},
+"nairobi": {
+"kod": "NBO",
+"ulke": "KE",
+"enlem": -1.3189,
+"boylam": 36.9282
+},
+"addis ababa": {
+"kod": "ADD",
+"ulke": "ET",
+"enlem": 8.9779,
+"boylam": 38.7993
+},
+"lagos": {
+"kod": "LOS",
+"ulke": "NG",
+"enlem": 6.5774,
+"boylam": 3.3212
+},
+"dakar": {
+"kod": "DSS",
+"ulke": "SN",
+"enlem": 14.6709,
+"boylam": -17.0728
+},
+"akra": {
+"kod": "ACC",
+"ulke": "GH",
+"enlem": 5.6052,
+"boylam": -0.1668
+},
+"darüsselam": {
+"kod": "DAR",
+"ulke": "TZ",
+"enlem": -6.8735,
+"boylam": 39.2073
+},
+"kigali": {
+"kod": "KGL",
+"ulke": "RW",
+"enlem": -1.9686,
+"boylam": 30.1395
+},
+"entebbe": {
+"kod": "EBB",
+"ulke": "UG",
+"enlem": 0.0424,
+"boylam": 32.4435
+},
+"zanzibar": {
+"kod": "ZNZ",
+"ulke": "TZ",
+"enlem": -6.222,
+"boylam": 39.2249
+},
+"mauritius": {
+"kod": "MRU",
+"ulke": "MU",
+"enlem": -20.4302,
+"boylam": 57.6836
+},
+"sidney": {
+"kod": "SYD",
+"ulke": "AU",
+"enlem": -33.9461,
+"boylam": 151.177
+},
+"melbourne": {
+"kod": "MEL",
+"ulke": "AU",
+"enlem": -37.6707,
+"boylam": 144.8379
+},
+"pendik": {
+"kod": "SAW",
+"ulke": "TR",
+"enlem": 40.8986,
+"boylam": 29.3092
+},
+"gaziemir": {
+"kod": "ADB",
+"ulke": "TR",
+"enlem": 38.2924,
+"boylam": 27.157
+},
+"tarsus": {
+"kod": "COV",
+"ulke": "TR",
+"enlem": 36.8915,
+"boylam": 35.0712
+},
+"yenisehir": {
+"kod": "YEI",
+"ulke": "TR",
+"enlem": 40.2552,
+"boylam": 29.5626
+},
+"corlu": {
+"kod": "TEQ",
+"ulke": "TR",
+"enlem": 41.1382,
+"boylam": 27.9191
+},
+"kartepe": {
+"kod": "KCO",
+"ulke": "TR",
+"enlem": 40.735,
+"boylam": 30.0833
+},
+"london": {
+"kod": "LHR",
+"ulke": "GB",
+"enlem": 51.4707,
+"boylam": -0.4599
+},
+"munich": {
+"kod": "MUC",
+"ulke": "DE",
+"enlem": 48.3538,
+"boylam": 11.7861
+},
+"frankfurt am main": {
+"kod": "FRA",
+"ulke": "DE",
+"enlem": 50.0267,
+"boylam": 8.5584
+},
+"nuremberg": {
+"kod": "NUE",
+"ulke": "DE",
+"enlem": 49.4987,
+"boylam": 11.0781
+},
+"zaventem": {
+"kod": "BRU",
+"ulke": "BE",
+"enlem": 50.9014,
+"boylam": 4.4844
+},
+"vienna": {
+"kod": "VIE",
+"ulke": "AT",
+"enlem": 48.1103,
+"boylam": 16.5697
+},
+"zurich": {
+"kod": "ZRH",
+"ulke": "CH",
+"enlem": 47.4581,
+"boylam": 8.5481
+},
+"geneva": {
+"kod": "GVA",
+"ulke": "CH",
+"enlem": 46.2381,
+"boylam": 6.109
+},
+"bale": {
+"kod": "BSL",
+"ulke": "FR",
+"enlem": 47.6007,
+"boylam": 7.5211
+},
+"rome": {
+"kod": "FCO",
+"ulke": "IT",
+"enlem": 41.8045,
+"boylam": 12.252
+},
+"ferno": {
+"kod": "MXP",
+"ulke": "IT",
+"enlem": 45.6306,
+"boylam": 8.7281
+},
+"venezia": {
+"kod": "VCE",
+"ulke": "IT",
+"enlem": 45.5053,
+"boylam": 12.3519
+},
+"barcelona": {
+"kod": "BCN",
+"ulke": "ES",
+"enlem": 41.2971,
+"boylam": 2.0785
+},
+"lisbon": {
+"kod": "LIS",
+"ulke": "PT",
+"enlem": 38.7813,
+"boylam": -9.1359
+},
+"spata-artemida": {
+"kod": "ATH",
+"ulke": "GR",
+"enlem": 37.9364,
+"boylam": 23.9445
+},
+"thessaloniki": {
+"kod": "SKG",
+"ulke": "GR",
+"enlem": 40.5193,
+"boylam": 22.97
+},
+"sofia": {
+"kod": "SOF",
+"ulke": "BG",
+"enlem": 42.6964,
+"boylam": 23.4177
+},
+"otopeni": {
+"kod": "OTP",
+"ulke": "RO",
+"enlem": 44.5718,
+"boylam": 26.1033
+},
+"budapest": {
+"kod": "BUD",
+"ulke": "HU",
+"enlem": 47.4302,
+"boylam": 19.2624
+},
+"prague": {
+"kod": "PRG",
+"ulke": "CZ",
+"enlem": 50.1009,
+"boylam": 14.2599
+},
+"warsaw": {
+"kod": "WAW",
+"ulke": "PL",
+"enlem": 52.1657,
+"boylam": 20.9671
+},
+"balice": {
+"kod": "KRK",
+"ulke": "PL",
+"enlem": 50.0777,
+"boylam": 19.7848
+},
+"copenhagen": {
+"kod": "CPH",
+"ulke": "DK",
+"enlem": 55.6179,
+"boylam": 12.656
+},
+"stockholm": {
+"kod": "ARN",
+"ulke": "SE",
+"enlem": 59.6485,
+"boylam": 17.9288
+},
+"ingliston": {
+"kod": "EDI",
+"ulke": "GB",
+"enlem": 55.9501,
+"boylam": -3.3723
+},
+"belgrade": {
+"kod": "BEG",
+"ulke": "RS",
+"enlem": 44.8184,
+"boylam": 20.3091
+},
+"ilinden": {
+"kod": "SKP",
+"ulke": "MK",
+"enlem": 41.9581,
+"boylam": 21.6226
+},
+"sarajevo": {
+"kod": "SJJ",
+"ulke": "BA",
+"enlem": 43.8246,
+"boylam": 18.3315
+},
+"prishtina": {
+"kod": "PRN",
+"ulke": "XK",
+"enlem": 42.5728,
+"boylam": 21.0358
+},
+"rinas": {
+"kod": "TIA",
+"ulke": "AL",
+"enlem": 41.4147,
+"boylam": 19.7206
+},
+"velika gorica": {
+"kod": "ZAG",
+"ulke": "HR",
+"enlem": 45.7429,
+"boylam": 16.0688
+},
+"zgornji brnik": {
+"kod": "LJU",
+"ulke": "SI",
+"enlem": 46.2237,
+"boylam": 14.4576
+},
+"chisinau": {
+"kod": "RMO",
+"ulke": "MD",
+"enlem": 46.9277,
+"boylam": 28.9317
+},
+"boryspil": {
+"kod": "KBP",
+"ulke": "UA",
+"enlem": 50.345,
+"boylam": 30.8947
+},
+"moscow": {
+"kod": "VKO",
+"ulke": "RU",
+"enlem": 55.5915,
+"boylam": 37.2615
+},
+"st. petersburg": {
+"kod": "LED",
+"ulke": "RU",
+"enlem": 59.8003,
+"boylam": 30.2625
+},
+"tbilisi": {
+"kod": "TBS",
+"ulke": "GE",
+"enlem": 41.6692,
+"boylam": 44.9547
+},
+"batumi": {
+"kod": "BUS",
+"ulke": "GE",
+"enlem": 41.6094,
+"boylam": 41.6003
+},
+"yerevan": {
+"kod": "EVN",
+"ulke": "AM",
+"enlem": 40.1489,
+"boylam": 44.3979
+},
+"ashgabat": {
+"kod": "ASB",
+"ulke": "TM",
+"enlem": 37.9868,
+"boylam": 58.361
+},
+"tashkent": {
+"kod": "TAS",
+"ulke": "UZ",
+"enlem": 41.2579,
+"boylam": 69.2812
+},
+"samarkand": {
+"kod": "SKD",
+"ulke": "UZ",
+"enlem": 39.7018,
+"boylam": 66.9815
+},
+"almaty": {
+"kod": "ALA",
+"ulke": "KZ",
+"enlem": 43.3543,
+"boylam": 77.0428
+},
+"bishkek": {
+"kod": "BSZ",
+"ulke": "KG",
+"enlem": 43.0613,
+"boylam": 74.4776
+},
+"dushanbe": {
+"kod": "DYU",
+"ulke": "TJ",
+"enlem": 38.5437,
+"boylam": 68.823
+},
+"tehran": {
+"kod": "IKA",
+"ulke": "IR",
+"enlem": 35.4161,
+"boylam": 51.1522
+},
+"tabriz": {
+"kod": "TBZ",
+"ulke": "IR",
+"enlem": 38.1339,
+"boylam": 46.235
+},
+"baghdad": {
+"kod": "BGW",
+"ulke": "IQ",
+"enlem": 33.2625,
+"boylam": 44.2346
+},
+"arbil": {
+"kod": "EBL",
+"ulke": "IQ",
+"enlem": 36.236,
+"boylam": 43.9466
+},
+"beirut": {
+"kod": "BEY",
+"ulke": "LB",
+"enlem": 33.8198,
+"boylam": 35.4874
+},
+"damascus": {
+"kod": "DAM",
+"ulke": "SY",
+"enlem": 33.4115,
+"boylam": 36.5156
+},
+"cairo": {
+"kod": "CAI",
+"ulke": "EG",
+"enlem": 30.1115,
+"boylam": 31.3967
+},
+"hurghada": {
+"kod": "HRG",
+"ulke": "EG",
+"enlem": 27.1768,
+"boylam": 33.7967
+},
+"sharm el sheikh": {
+"kod": "SSH",
+"ulke": "EG",
+"enlem": 27.9773,
+"boylam": 34.3947
+},
+"tunis": {
+"kod": "TUN",
+"ulke": "TN",
+"enlem": 36.851,
+"boylam": 10.2272
+},
+"algiers": {
+"kod": "ALG",
+"ulke": "DZ",
+"enlem": 36.6939,
+"boylam": 3.2145
+},
+"casablanca": {
+"kod": "CMN",
+"ulke": "MA",
+"enlem": 33.3675,
+"boylam": -7.59
+},
+"marrakesh": {
+"kod": "RAK",
+"ulke": "MA",
+"enlem": 31.6048,
+"boylam": -8.0358
+},
+"abu dhabi": {
+"kod": "AUH",
+"ulke": "AE",
+"enlem": 24.441,
+"boylam": 54.6492
+},
+"kuwait city": {
+"kod": "KWI",
+"ulke": "KW",
+"enlem": 29.2245,
+"boylam": 47.9698
+},
+"manama": {
+"kod": "BAH",
+"ulke": "BH",
+"enlem": 26.2673,
+"boylam": 50.6376
+},
+"muscat": {
+"kod": "MCT",
+"ulke": "OM",
+"enlem": 23.6002,
+"boylam": 58.2853
+},
+"riyadh": {
+"kod": "RUH",
+"ulke": "SA",
+"enlem": 24.9576,
+"boylam": 46.6988
+},
+"jeddah": {
+"kod": "JED",
+"ulke": "SA",
+"enlem": 21.6802,
+"boylam": 39.1574
+},
+"medina": {
+"kod": "MED",
+"ulke": "SA",
+"enlem": 24.5534,
+"boylam": 39.7051
+},
+"attock": {
+"kod": "ISB",
+"ulke": "PK",
+"enlem": 33.549,
+"boylam": 72.8257
+},
+"karachi": {
+"kod": "KHI",
+"ulke": "PK",
+"enlem": 24.9065,
+"boylam": 67.1608
+},
+"lahore": {
+"kod": "LHE",
+"ulke": "PK",
+"enlem": 31.5216,
+"boylam": 74.4036
+},
+"new delhi": {
+"kod": "DEL",
+"ulke": "IN",
+"enlem": 28.5556,
+"boylam": 77.0952
+},
+"dhaka": {
+"kod": "DAC",
+"ulke": "BD",
+"enlem": 23.8433,
+"boylam": 90.3978
+},
+"colombo": {
+"kod": "CMB",
+"ulke": "LK",
+"enlem": 7.1808,
+"boylam": 79.8841
+},
+"singapore": {
+"kod": "SIN",
+"ulke": "SG",
+"enlem": 1.3502,
+"boylam": 103.994
+},
+"sepang": {
+"kod": "KUL",
+"ulke": "MY",
+"enlem": 2.7456,
+"boylam": 101.71
+},
+"jakarta": {
+"kod": "CGK",
+"ulke": "ID",
+"enlem": -6.1256,
+"boylam": 106.656
+},
+"kuta": {
+"kod": "DPS",
+"ulke": "ID",
+"enlem": -8.7484,
+"boylam": 115.1671
+},
+"ho chi minh city": {
+"kod": "SGN",
+"ulke": "VN",
+"enlem": 10.8188,
+"boylam": 106.652
+},
+"beijing": {
+"kod": "PEK",
+"ulke": "CN",
+"enlem": 40.0773,
+"boylam": 116.5967
+},
+"shanghai": {
+"kod": "PVG",
+"ulke": "CN",
+"enlem": 31.1434,
+"boylam": 121.805
+},
+"seoul": {
+"kod": "ICN",
+"ulke": "KR",
+"enlem": 37.4691,
+"boylam": 126.451
+},
+"taoyuan": {
+"kod": "TPE",
+"ulke": "TW",
+"enlem": 25.0777,
+"boylam": 121.233
+},
+"dulles": {
+"kod": "IAD",
+"ulke": "US",
+"enlem": 38.9445,
+"boylam": -77.4558
+},
+"dallas-fort worth": {
+"kod": "DFW",
+"ulke": "US",
+"enlem": 32.8968,
+"boylam": -97.038
+},
+"mexico city": {
+"kod": "MEX",
+"ulke": "MX",
+"enlem": 19.4358,
+"boylam": -99.0703
+},
+"accra": {
+"kod": "ACC",
+"ulke": "GH",
+"enlem": 5.6052,
+"boylam": -0.1668
+},
+"dar es salaam": {
+"kod": "DAR",
+"ulke": "TZ",
+"enlem": -6.8735,
+"boylam": 39.2073
+},
+"plaine magnien": {
+"kod": "MRU",
+"ulke": "MU",
+"enlem": -20.4302,
+"boylam": 57.6836
+},
+"sydney": {
+"kod": "SYD",
+"ulke": "AU",
+"enlem": -33.9461,
+"boylam": 151.177
+}
+}
