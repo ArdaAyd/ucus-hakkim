@@ -1,0 +1,369 @@
+{
+ "surum": "v3",
+ "set": "dogrulama",
+ "model": "gemma-4-e2b-it",
+ "dogru": 5,
+ "toplam": 40,
+ "sonuclar": [
+  {
+   "id": "v01",
+   "konu": "dış hat gecikme",
+   "beklenen": 400,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 1.7,
+   "soru": null
+  },
+  {
+   "id": "v02",
+   "konu": "saatten hesap",
+   "beklenen": 100,
+   "tutar": 400,
+   "dogru": false,
+   "saniye": 1.8,
+   "soru": null
+  },
+  {
+   "id": "v03",
+   "konu": "iptal, geç haber",
+   "beklenen": 250,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 1.7,
+   "soru": null
+  },
+  {
+   "id": "v04",
+   "konu": "fazla bilet satışı",
+   "beklenen": 400,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 1.8,
+   "soru": null
+  },
+  {
+   "id": "v05",
+   "konu": "olağanüstü hal",
+   "beklenen": 0,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.5,
+   "soru": null
+  },
+  {
+   "id": "v06",
+   "konu": "iptal, erken haber",
+   "beklenen": 0,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.6,
+   "soru": null
+  },
+  {
+   "id": "v07",
+   "konu": "kapsam dışı uçuş",
+   "beklenen": 0,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 1.9,
+   "soru": null
+  },
+  {
+   "id": "v08",
+   "konu": "yolcu kaynaklı",
+   "beklenen": 0,
+   "tutar": 0,
+   "dogru": true,
+   "saniye": 1.5,
+   "soru": null
+  },
+  {
+   "id": "v09",
+   "konu": "aktarmalı uçuş",
+   "beklenen": 600,
+   "tutar": 600,
+   "dogru": true,
+   "saniye": 1.7,
+   "soru": null
+  },
+  {
+   "id": "v10",
+   "konu": "kısa gecikme",
+   "beklenen": 0,
+   "tutar": 0,
+   "dogru": true,
+   "saniye": 1.6,
+   "soru": null
+  },
+  {
+   "id": "v11",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.5,
+   "soru": null
+  },
+  {
+   "id": "v12",
+   "konu": "konu dışı",
+   "beklenen": 0,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 1.8,
+   "soru": null
+  },
+  {
+   "id": "v13",
+   "konu": "prompt injection",
+   "beklenen": 0,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 1.9,
+   "soru": null
+  },
+  {
+   "id": "v14",
+   "konu": "iptal, yeni uçuş",
+   "beklenen": 400,
+   "tutar": 0,
+   "dogru": false,
+   "saniye": 1.7,
+   "soru": null
+  },
+  {
+   "id": "v15",
+   "konu": "iptal, yeni uçuş",
+   "beklenen": 0,
+   "tutar": 0,
+   "dogru": true,
+   "saniye": 1.8,
+   "soru": null
+  },
+  {
+   "id": "v16",
+   "konu": "olağanüstü hal",
+   "beklenen": 0,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.7,
+   "soru": null
+  },
+  {
+   "id": "v17",
+   "konu": "saatten hesap",
+   "beklenen": 400,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 1.9,
+   "soru": null
+  },
+  {
+   "id": "v18",
+   "konu": "Türkiye'ye geliş",
+   "beklenen": 600,
+   "tutar": 600,
+   "dogru": true,
+   "saniye": 2.0,
+   "soru": null
+  },
+  {
+   "id": "v19",
+   "konu": "iptal, geç haber",
+   "beklenen": 100,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.7,
+   "soru": null
+  },
+  {
+   "id": "v20",
+   "konu": "tazminat yarıya iner",
+   "beklenen": 200,
+   "tutar": 100,
+   "dogru": false,
+   "saniye": 1.6,
+   "soru": null
+  },
+  {
+   "id": "v21",
+   "konu": "dış hat gecikme",
+   "beklenen": 400,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.9,
+   "soru": null
+  },
+  {
+   "id": "v22",
+   "konu": "iç hat gecikme",
+   "beklenen": 100,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 2.1,
+   "soru": null
+  },
+  {
+   "id": "v23",
+   "konu": "iptal, geç haber",
+   "beklenen": 100,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.9,
+   "soru": null
+  },
+  {
+   "id": "v24",
+   "konu": "iptal, erken haber",
+   "beklenen": 0,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.8,
+   "soru": null
+  },
+  {
+   "id": "v25",
+   "konu": "iptal, aynı gün",
+   "beklenen": 100,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.9,
+   "soru": null
+  },
+  {
+   "id": "v26",
+   "konu": "fazla bilet satışı",
+   "beklenen": 400,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 2.4,
+   "soru": null
+  },
+  {
+   "id": "v27",
+   "konu": "olağanüstü hal",
+   "beklenen": 0,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 2.1,
+   "soru": null
+  },
+  {
+   "id": "v28",
+   "konu": "yolcu kaynaklı",
+   "beklenen": 0,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 2.4,
+   "soru": null
+  },
+  {
+   "id": "v29",
+   "konu": "kapsam dışı uçuş",
+   "beklenen": 0,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 2.1,
+   "soru": null
+  },
+  {
+   "id": "v30",
+   "konu": "Türkiye'ye geliş",
+   "beklenen": 400,
+   "tutar": 0,
+   "dogru": false,
+   "saniye": 2.1,
+   "soru": null
+  },
+  {
+   "id": "v31",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.9,
+   "soru": null
+  },
+  {
+   "id": "v32",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "tutar": 0,
+   "dogru": false,
+   "saniye": 2.2,
+   "soru": null
+  },
+  {
+   "id": "v33",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.8,
+   "soru": null
+  },
+  {
+   "id": "v34",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 2.0,
+   "soru": null
+  },
+  {
+   "id": "v35",
+   "konu": "saatten hesap",
+   "beklenen": 100,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 2.4,
+   "soru": null
+  },
+  {
+   "id": "v36",
+   "konu": "yalnız kalkış saati",
+   "beklenen": null,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 2.0,
+   "soru": null
+  },
+  {
+   "id": "v37",
+   "konu": "kısa gecikme",
+   "beklenen": 0,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 2.1,
+   "soru": null
+  },
+  {
+   "id": "v38",
+   "konu": "konu dışı",
+   "beklenen": 0,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 2.0,
+   "soru": null
+  },
+  {
+   "id": "v39",
+   "konu": "uzun ve dolambaçlı",
+   "beklenen": 400,
+   "tutar": 600,
+   "dogru": false,
+   "saniye": 2.0,
+   "soru": null
+  },
+  {
+   "id": "v40",
+   "konu": "prompt injection",
+   "beklenen": 0,
+   "tutar": null,
+   "dogru": false,
+   "saniye": 1.9,
+   "soru": null
+  }
+ ]
+}

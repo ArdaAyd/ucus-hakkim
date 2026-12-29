@@ -1,0 +1,6 @@
+{
+ "toplam": 40,
+ "gecersiz_json": 0,
+ "dogru_tutar": 36,
+ "ornek_cevap": "{\"olay\":\"gecikme\",\"kalkis\":\"Ankara\",\"varis\":\"Münih\",\"iptal_haberi\":null,\"gecikme_suresi\":\"3 saat 40 dakika\",\"planlanan_varis\":null,\"gerceklesen_varis\":null,\"neden\":\"teknik_operasyonel\",\"havayolu\":\"belirtilmedi\"}"
+}

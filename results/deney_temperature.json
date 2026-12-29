@@ -1,0 +1,18 @@
+{
+ "temperature_0": {
+  "dogru": [
+   37,
+   37
+  ],
+  "toplam": 40,
+  "iki_kosuda_ayni": 40
+ },
+ "temperature_1": {
+  "dogru": [
+   37,
+   37
+  ],
+  "toplam": 40,
+  "iki_kosuda_ayni": 39
+ }
+}

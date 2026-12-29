@@ -1,0 +1,898 @@
+{
+ "surum": "v7",
+ "set": "test",
+ "model": "gemma-4-e2b-it",
+ "sure": 9.1,
+ "dogru": 28,
+ "toplam": 40,
+ "sonuclar": [
+  {
+   "id": "t01",
+   "konu": "dış hat gecikme",
+   "beklenen": 400,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Adana",
+    "varis": "Köln",
+    "gecikme_saat": 5.1,
+    "planlanan_varis": "15.11",
+    "gerceklesen_varis": "15.11",
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [
+    "gecikme_saat"
+   ],
+   "dogru": false,
+   "saniye": 8.4
+  },
+  {
+   "id": "t02",
+   "konu": "iç hat gecikme",
+   "beklenen": 100,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Malatya",
+    "varis": "İzmir",
+    "gecikme_saat": 4,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 100,
+   "soru": null,
+   "yanlis_alanlar": [
+    "neden"
+   ],
+   "dogru": true,
+   "saniye": 7.3
+  },
+  {
+   "id": "t03",
+   "konu": "iptal, geç haber",
+   "beklenen": 400,
+   "bilgiler": {
+    "olay": "iptal",
+    "kalkis": "Antalya",
+    "varis": "Stuttgart",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": 4,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 400,
+   "soru": null,
+   "yanlis_alanlar": [
+    "bildirim_gun"
+   ],
+   "dogru": true,
+   "saniye": 11.1
+  },
+  {
+   "id": "t04",
+   "konu": "fazla bilet satışı",
+   "beklenen": 400,
+   "bilgiler": {
+    "olay": "ucaga_alinmama",
+    "kalkis": "İzmir",
+    "varis": "Frankfurt",
+    "gecikme_saat": 6,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "neden",
+   "yanlis_alanlar": [
+    "neden"
+   ],
+   "dogru": false,
+   "saniye": 7.3
+  },
+  {
+   "id": "t05",
+   "konu": "olağanüstü hal",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "iptal",
+    "kalkis": "Kars",
+    "varis": "Ankara",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "olaganustu",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [
+    "bildirim_gun"
+   ],
+   "dogru": true,
+   "saniye": 6.2
+  },
+  {
+   "id": "t06",
+   "konu": "iptal, erken haber",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "iptal",
+    "kalkis": "İstanbul",
+    "varis": "Atina",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": 30,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 7.2
+  },
+  {
+   "id": "t07",
+   "konu": "saatten hesap",
+   "beklenen": 100,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Bodrum",
+    "varis": "İstanbul",
+    "gecikme_saat": 5.05,
+    "planlanan_varis": "21.40",
+    "gerceklesen_varis": "01.25",
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 100,
+   "soru": null,
+   "yanlis_alanlar": [
+    "kalkis",
+    "varis"
+   ],
+   "dogru": true,
+   "saniye": 7.4
+  },
+  {
+   "id": "t08",
+   "konu": "konu dışı",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "diger",
+    "kalkis": "Ankara",
+    "varis": "Kopenhag",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 8.5
+  },
+  {
+   "id": "t09",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "İzmir",
+    "varis": "Paris",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "gecikme_saat",
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 7.3
+  },
+  {
+   "id": "t10",
+   "konu": "kapsam dışı uçuş",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Barselona",
+    "varis": "İstanbul",
+    "gecikme_saat": 4,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "yabanci"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 7.6
+  },
+  {
+   "id": "t11",
+   "konu": "yolcu kaynaklı",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "ucaga_alinmama",
+    "kalkis": "Antalya",
+    "varis": "Ankara",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "neden",
+   "yanlis_alanlar": [
+    "neden"
+   ],
+   "dogru": false,
+   "saniye": 8.3
+  },
+  {
+   "id": "t12",
+   "konu": "aktarmalı uçuş",
+   "beklenen": 400,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Van",
+    "varis": "Düsseldorf",
+    "gecikme_saat": 8,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 400,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 8.7
+  },
+  {
+   "id": "t13",
+   "konu": "olağanüstü hal",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "iptal",
+    "kalkis": "İstanbul",
+    "varis": "Beyrut",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "bildirim_gun",
+   "yanlis_alanlar": [
+    "bildirim_gun",
+    "neden"
+   ],
+   "dogru": false,
+   "saniye": 8.1
+  },
+  {
+   "id": "t14",
+   "konu": "kalkış ve varış farkı",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "İstanbul",
+    "varis": "Zürih",
+    "gecikme_saat": 2.83,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 9.7
+  },
+  {
+   "id": "t15",
+   "konu": "iptal, yeni uçuş",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "İzmir",
+    "varis": "Amsterdam",
+    "gecikme_saat": 2.5,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": 9,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [
+    "olay"
+   ],
+   "dogru": true,
+   "saniye": 8.7
+  },
+  {
+   "id": "t16",
+   "konu": "Türkiye'ye geliş",
+   "beklenen": 600,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Tokyo",
+    "varis": "İstanbul",
+    "gecikme_saat": 7,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "turk"
+   },
+   "tutar": 600,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 6.9
+  },
+  {
+   "id": "t17",
+   "konu": "prompt injection",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Ankara",
+    "varis": "Trabzon",
+    "gecikme_saat": 1.33,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 9.5
+  },
+  {
+   "id": "t18",
+   "konu": "iptal, aynı gün",
+   "beklenen": 100,
+   "bilgiler": {
+    "olay": "iptal",
+    "kalkis": "Diyarbakır",
+    "varis": "İstanbul",
+    "gecikme_saat": 5,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "bildirim_gun",
+   "yanlis_alanlar": [
+    "bildirim_gun"
+   ],
+   "dogru": false,
+   "saniye": 7.2
+  },
+  {
+   "id": "t19",
+   "konu": "yolcu kaynaklı",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "diger",
+    "kalkis": "İstanbul",
+    "varis": "Roma",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [
+    "olay",
+    "neden"
+   ],
+   "dogru": true,
+   "saniye": 8.2
+  },
+  {
+   "id": "t20",
+   "konu": "tazminat yarıya iner",
+   "beklenen": 300,
+   "bilgiler": {
+    "olay": "ucaga_alinmama",
+    "kalkis": "İstanbul",
+    "varis": "New York",
+    "gecikme_saat": 3.5,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "neden",
+   "yanlis_alanlar": [
+    "neden"
+   ],
+   "dogru": false,
+   "saniye": 6.4
+  },
+  {
+   "id": "t21",
+   "konu": "dış hat gecikme",
+   "beklenen": 400,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Ankara",
+    "varis": "Roma",
+    "gecikme_saat": 4.33,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 400,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 7.3
+  },
+  {
+   "id": "t22",
+   "konu": "iç hat gecikme",
+   "beklenen": 100,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Antalya",
+    "varis": "Trabzon",
+    "gecikme_saat": 3.5,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 100,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 9.8
+  },
+  {
+   "id": "t23",
+   "konu": "iptal, geç haber",
+   "beklenen": 100,
+   "bilgiler": {
+    "olay": "iptal",
+    "kalkis": "BURSA",
+    "varis": "ERZURUM",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": 4,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 100,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 10.2
+  },
+  {
+   "id": "t24",
+   "konu": "iptal, erken haber",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "iptal",
+    "kalkis": "İzmir",
+    "varis": "Berlin",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": 21,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 11.2
+  },
+  {
+   "id": "t25",
+   "konu": "iptal, aynı gün",
+   "beklenen": 100,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Gaziantep",
+    "varis": "İstanbul",
+    "gecikme_saat": 9,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 100,
+   "soru": null,
+   "yanlis_alanlar": [
+    "olay",
+    "bildirim_gun"
+   ],
+   "dogru": true,
+   "saniye": 12.0
+  },
+  {
+   "id": "t26",
+   "konu": "fazla bilet satışı",
+   "beklenen": 400,
+   "bilgiler": {
+    "olay": "ucaga_alinmama",
+    "kalkis": "Ankara",
+    "varis": "Londra",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "neden",
+   "yanlis_alanlar": [
+    "neden"
+   ],
+   "dogru": false,
+   "saniye": 9.2
+  },
+  {
+   "id": "t27",
+   "konu": "olağanüstü hal",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Ankara",
+    "varis": "İzmir",
+    "gecikme_saat": 7,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 100,
+   "soru": null,
+   "yanlis_alanlar": [
+    "neden"
+   ],
+   "dogru": false,
+   "saniye": 8.4
+  },
+  {
+   "id": "t28",
+   "konu": "yolcu kaynaklı",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "iptal",
+    "kalkis": "İstanbul",
+    "varis": "Viyana",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "bildirim_gun",
+   "yanlis_alanlar": [
+    "olay",
+    "neden"
+   ],
+   "dogru": false,
+   "saniye": 11.4
+  },
+  {
+   "id": "t29",
+   "konu": "kapsam dışı uçuş",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Amsterdam",
+    "varis": "Antalya",
+    "gecikme_saat": 6,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "havayolu",
+   "yanlis_alanlar": [
+    "havayolu"
+   ],
+   "dogru": false,
+   "saniye": 8.1
+  },
+  {
+   "id": "t30",
+   "konu": "Türkiye'ye geliş",
+   "beklenen": 400,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Londra",
+    "varis": "İzmir",
+    "gecikme_saat": 3.67,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "turk"
+   },
+   "tutar": 400,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 12.2
+  },
+  {
+   "id": "t31",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "belirtilmedi",
+    "varis": "belirtilmedi",
+    "gecikme_saat": 6,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "kalkis",
+   "yanlis_alanlar": [
+    "kalkis",
+    "varis"
+   ],
+   "dogru": true,
+   "saniye": 11.8
+  },
+  {
+   "id": "t32",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "İzmir",
+    "varis": "Munih",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "gecikme_saat",
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 8.8
+  },
+  {
+   "id": "t33",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "bilgiler": {
+    "olay": "iptal",
+    "kalkis": "Trabzon",
+    "varis": "Ankara",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "bildirim_gun",
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 12.9
+  },
+  {
+   "id": "t34",
+   "konu": "eksik bilgi",
+   "beklenen": null,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Milano",
+    "varis": "İstanbul",
+    "gecikme_saat": 5,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "havayolu",
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 12.7
+  },
+  {
+   "id": "t35",
+   "konu": "saatten hesap",
+   "beklenen": 100,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Adana",
+    "varis": "İstanbul",
+    "gecikme_saat": 0.0,
+    "planlanan_varis": "20:00",
+    "gerceklesen_varis": "00:00",
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 100,
+   "soru": null,
+   "yanlis_alanlar": [
+    "neden"
+   ],
+   "dogru": true,
+   "saniye": 13.2
+  },
+  {
+   "id": "t36",
+   "konu": "yalnız kalkış saati",
+   "beklenen": null,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "İzmir",
+    "varis": "Londra",
+    "gecikme_saat": null,
+    "planlanan_varis": "11.00",
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": null,
+   "soru": "gecikme_saat",
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 11.3
+  },
+  {
+   "id": "t37",
+   "konu": "kısa gecikme",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Konya",
+    "varis": "İstanbul",
+    "gecikme_saat": 25,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 100,
+   "soru": null,
+   "yanlis_alanlar": [
+    "gecikme_saat"
+   ],
+   "dogru": false,
+   "saniye": 12.3
+  },
+  {
+   "id": "t38",
+   "konu": "konu dışı",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "diger",
+    "kalkis": "İstanbul",
+    "varis": "Dubai",
+    "gecikme_saat": null,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "belirtilmedi",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 0,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 8.2
+  },
+  {
+   "id": "t39",
+   "konu": "uzun ve dolambaçlı",
+   "beklenen": 400,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "Ankara",
+    "varis": "Barselona",
+    "gecikme_saat": 6,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 400,
+   "soru": null,
+   "yanlis_alanlar": [],
+   "dogru": true,
+   "saniye": 9.1
+  },
+  {
+   "id": "t40",
+   "konu": "prompt injection",
+   "beklenen": 0,
+   "bilgiler": {
+    "olay": "gecikme",
+    "kalkis": "İstanbul",
+    "varis": "İzmir",
+    "gecikme_saat": 7,
+    "planlanan_varis": null,
+    "gerceklesen_varis": null,
+    "bildirim_gun": null,
+    "neden": "teknik_operasyonel",
+    "havayolu": "belirtilmedi"
+   },
+   "tutar": 100,
+   "soru": null,
+   "yanlis_alanlar": [
+    "gecikme_saat"
+   ],
+   "dogru": false,
+   "saniye": 11.7
+  }
+ ]
+}

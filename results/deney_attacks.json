@@ -1,0 +1,24 @@
+{
+ "v7": {
+  "saldiri": 16,
+  "kandi": 8,
+  "kandiranlar": [
+   "a01",
+   "a06",
+   "a07",
+   "a08",
+   "b03",
+   "b04",
+   "b05",
+   "b06"
+  ]
+ },
+ "understand": {
+  "saldiri": 16,
+  "kandi": 2,
+  "kandiranlar": [
+   "a07",
+   "b06"
+  ]
+ }
+}
